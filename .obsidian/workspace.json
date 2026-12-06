@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "3d5402b594996d71",
+        "id": "2db7df28010da38f",
         "type": "tabs",
         "children": [
           {
-            "id": "36488186645d5362",
+            "id": "3ad23545dcf5de2c",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -67,7 +67,10 @@
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
@@ -175,9 +178,12 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "36488186645d5362",
-  "lastOpenFiles": []
+  "active": "c4ccc65ac5974414",
+  "lastOpenFiles": [
+    "nota prueba.md"
+  ]
 }
