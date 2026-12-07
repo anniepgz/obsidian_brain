@@ -392,7 +392,7 @@ Sommerville discusses these distinctions in Chapter 24, §24.5, pp. 717–723.
 |Testability|Test coverage|Percentage of selected statements or branches executed by tests.|
 
 ### 7.2. Examples of quantitative evaluation
-
+```
 **Availability**
 
 Availability can be calculated as:
@@ -422,6 +422,8 @@ If automated tests execute 850 out of 1,000 statements:
 [  
 Coverage = 85%  
 ]
+```
+
 
 However, coverage does not demonstrate that all possible defects have been detected. A test can execute a statement without adequately verifying its behavior.
 
