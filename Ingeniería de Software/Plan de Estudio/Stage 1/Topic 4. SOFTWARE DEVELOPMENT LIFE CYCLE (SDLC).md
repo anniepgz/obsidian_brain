@@ -88,7 +88,7 @@ Marks the end of the product's operational life. It involves planning the transi
 
 The following Mermaid diagram represents the relationship between the principal lifecycle stages, including the possibility of returning to earlier activities when requirements or technical conditions change.
 
-```
+```mermaid
 flowchart TD
     A["Planning and Feasibility"] --> B["Requirements Analysis"]
     B --> C["Software Design"]
@@ -118,7 +118,15 @@ Sommerville (2016, Chapter 2, §2.2, pp. 54–61) identifies four fundamental ac
 These activities are broader than individual SDLC phases. For example, software development encompasses design and implementation, while software evolution includes modifications throughout the operational lifetime.
 
 Their organization depends on the selected development model. A waterfall approach structures them predominantly in sequence, whereas incremental development allows them to overlap and recur.
+``` mermaid 
 
+flowchart TD
+    A["Software Specification"] --> B["Software Development"]
+    B --> C["Software Validation"]
+    C --> D["Software Evolution"]
+    D -.->|"Changing requirements"| A
+    
+```
 
 ## 6. Cross-Cutting Engineering Activities
 
