@@ -7,9 +7,7 @@ Its purpose is to establish an organized framework for transforming identified r
 It is important to distinguish between two related concepts:
 
 - **Software life cycle:** The complete existence of a software product, from its initial conception to its retirement.
-    
 - **Software life cycle model:** A representation of how development activities and lifecycle stages are structured and coordinated.
-    
 
 A lifecycle model determines how activities are distributed and when they occur. Depending on the selected approach, activities may be performed sequentially, concurrently, or iteratively.
 

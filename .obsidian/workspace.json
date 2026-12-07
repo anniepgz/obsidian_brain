@@ -67,10 +67,14 @@
             "id": "57cdf090abf515b0",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Software Engineer/Plan de Estudio/Stage 1/Topic 4. SOFTWARE DEVELOPMENT LIFE CYCLE (SDLC).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Topic 4. SOFTWARE DEVELOPMENT LIFE CYCLE (SDLC)"
             }
           }
         ],
