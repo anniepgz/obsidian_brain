@@ -254,12 +254,12 @@ A significant milestone was the publication of the **Manifesto for Agile Softwar
 
 The manifesto established four fundamental values:
 
-|Traditional emphasis|Agile preference|
-|---|---|
-|Processes and tools|Individuals and interactions|
-|Comprehensive documentation|Working software|
-|Contract negotiation|Customer collaboration|
-|Following a plan|Responding to change|
+| Traditional emphasis        | Agile preference             |
+| --------------------------- | ---------------------------- |
+| Processes and tools         | Individuals and interactions |
+| Comprehensive documentation | Working software             |
+| Contract negotiation        | Customer collaboration       |
+| Following a plan            | Responding to change         |
 
 The values on the right remain important; Agile gives greater priority to the elements on the left.
 
