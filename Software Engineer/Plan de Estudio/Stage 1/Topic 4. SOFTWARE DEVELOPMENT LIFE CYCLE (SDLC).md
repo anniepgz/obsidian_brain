@@ -148,7 +148,4 @@ The international reference for software lifecycle processes is **ISO/IEC/IEEE 1
 Its latest published edition, ISO/IEC/IEEE 12207:2026 (Edition 2, published April 2026), establishes a common framework covering the acquisition, supply, development, operation, maintenance, and disposal of software products and services.
 
 An important characteristic of this standard is that it does not prescribe a particular development methodology or lifecycle model. Instead, it provides processes and activities that organizations can organize according to their projects.
-
 It also recognizes that lifecycle processes can be applied concurrently, iteratively, recursively, and incrementally.
-
-[ISO/IEC/IEEE 12207:2026 — Official standard information](https://www.iso.org/standard/90219.html)
