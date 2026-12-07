@@ -452,12 +452,12 @@ Controlling WIP helps reduce excessive task switching, exposes bottlenecks, and 
 
 The Kanban Guide (2025.5) establishes four mandatory flow metrics:
 
-|Metric|Definition|
-|---|---|
-|WIP|Number of work items started but not completed.|
-|Throughput|Number of work items completed per unit of time.|
-|Work Item Age|Time elapsed since a work item started and up to the present.|
-|Cycle Time|Time elapsed between the start and completion of a work item.|
+| Metric        | Definition                                                    |
+| ------------- | ------------------------------------------------------------- |
+| WIP           | Number of work items started but not completed.               |
+| Throughput    | Number of work items completed per unit of time.              |
+| Work Item Age | Time elapsed since a work item started and up to the present. |
+| Cycle Time    | Time elapsed between the start and completion of a work item. |
 
 These metrics provide information about workflow performance and help teams identify opportunities for improvement.
 
