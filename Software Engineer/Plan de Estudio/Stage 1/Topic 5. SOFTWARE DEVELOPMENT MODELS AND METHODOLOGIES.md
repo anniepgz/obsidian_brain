@@ -83,7 +83,11 @@ Sommerville identifies embedded systems, critical systems requiring extensive sa
 
 The model is less suitable when requirements change rapidly and continuous customer feedback is essential.
 
-**Source:** Sommerville (2016), Chapter 2, §2.1.1, pp. 47–50; Royce (1970), _Managing the Development of Large Software Systems_.
+### 2.5 Problemas frecuentes de waterfall
+
+1. Es raro que los proyectos reales sigan el flujo secuencial propuesto por el modelo. Aun que el modelo lineal acepta repeticiones, lo hace en forma indirecta. Como resultado, los cambios generan confusión conforme el equipo del proyecto avanza.
+2. A menudo, es difícil para el cliente enunciar en forma explícita todos los requerimien tos. El modelo de la cascada necesita que se haga y tiene dificultades para aceptar la in certidumbre natural que existe al principio de muchos proyectos. 
+3. El cliente debe tener paciencia. No se dispondrá de una versión funcional del(de los) programa(s) hasta que el proyecto esté muy avanzado. Un error grande sería desastroso si se detectara hasta revisar el programa en funcionamiento
 
 ## 3. Incremental Development Model
 
