@@ -263,8 +263,6 @@ The manifesto established four fundamental values:
 
 The values on the right remain important; Agile gives greater priority to the elements on the left.
 
-[Official Agile Manifesto](https://agilemanifesto.org/).
-
 ### 6.2. Fundamental principles
 
 The Agile Manifesto is supported by twelve principles. Some of its most significant ideas are:
