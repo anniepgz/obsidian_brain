@@ -140,7 +140,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 252.70001220703125
   },
   "right": {
     "id": "be256bbebb8d7583",
@@ -246,7 +246,7 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "57cdf090abf515b0",
+  "active": "c4ccc65ac5974414",
   "lastOpenFiles": [
     "Ingeniería de Software/Plan de Estudio/Study Guide.md",
     "Topic 6. SOFTWARE QUALITY.md",

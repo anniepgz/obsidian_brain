@@ -392,37 +392,20 @@ Sommerville discusses these distinctions in Chapter 24, §24.5, pp. 717–723.
 |Testability|Test coverage|Percentage of selected statements or branches executed by tests.|
 
 ### 7.2. Examples of quantitative evaluation
-```
 **Availability**
 
 Availability can be calculated as:
-
-[  
-Availability = \frac{Uptime}{Total\ Scheduled\ Time}\times100  
-]
+$$Availability = \frac{Uptime}{Total\ Scheduled\ Time}\times100  
+$$
 
 For example, a system operating for 30 days has 43,200 scheduled minutes. If it experiences 30 minutes of downtime:
-
-[  
-Availability = \frac{43,170}{43,200}\times100  
-]
-
-[  
-Availability \approx 99.93%  
-]
+$$Availability \approx 99.93  $$
 
 **Test coverage**
-
-[  
-Coverage = \frac{Executed\ Statements}{Total\ Statements}\times100  
-]
+$$Coverage = \frac{Executed\ Statements}{Total\ Statements}\times100  $$
 
 If automated tests execute 850 out of 1,000 statements:
-
-[  
-Coverage = 85%  
-]
-```
+$$Coverage = 85$$
 
 
 However, coverage does not demonstrate that all possible defects have been detected. A test can execute a statement without adequately verifying its behavior.
