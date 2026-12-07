@@ -94,7 +94,7 @@ Sommerville identifies four fundamental activities common to software processes:
 
 These activities provide a general conceptual framework. They do not necessarily occur as strictly sequential phases; depending on the development process, they may overlap or be repeated.
 
-```
+```mermaid
 flowchart TD
     A["Software Specification"] --> B["Software Development"]
     B --> C["Software Validation"]
