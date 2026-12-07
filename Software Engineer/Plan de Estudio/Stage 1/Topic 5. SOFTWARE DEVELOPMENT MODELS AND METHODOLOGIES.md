@@ -178,12 +178,13 @@ flowchart TD
 
 An important application of iterative development is prototyping. A prototype is an early version of a system used to investigate requirements, evaluate design alternatives, or obtain stakeholder feedback before committing to a final implementation.
 
-Sommerville discusses prototyping as a technique for coping with changing requirements in Chapter 2, §2.3.1, pp. 63–64.
+### 4.4. Prototipos
 
-**Additional academic source:** The Open University, _Approaches to Software Development_, §2.2.2, "An Overall Process Model," explains the combination of iterative and incremental development.
+Es frecuente que un cliente defina un conjunto de objetivos generales para el software, pero que no identifique los requerimientos detallados para las funciones y características. En otros casos, el desarrollador tal vez no esté seguro de la eficiencia de un algoritmo, de la adaptabilidad de un sistema operativo o de la forma que debe adoptar la interacción entre el humano y la máquina. En estas situaciones, y muchas otras, el paradigma de hacer prototipos tal vez ofrezca el mejor enfoque. El ideal es que el prototipo sirva como mecanismo para identificar los requerimientos del software.
 
-[Read the Open University material](https://www.open.edu/openlearn/science-maths-technology/approaches-software-development/content-section-2.2.2).
-
+No obstante, hacer prototipos llega a ser problemático por las siguientes razones:
+1. Los participantes ven lo que parece ser una versión funcional del software, sin darse cuenta de que el prototipo se obtuvo de manera caprichosa; no perciben que en la prisa por hacer que funcionara, usted no consideró la calidad general del software o la facilidad de darle mantenimiento a largo plazo. Cuando se les informa que el producto debe rehacerse a fin de obtener altos niveles de calidad, los participantes gritan que es usted un tonto y piden “unos cuantos arreglos” para hacer del prototipo un producto funcio nal. Con demasiada frecuencia, el gerente de desarrollo del software cede. 
+2. Como ingeniero de software, es frecuente que llegue a compromisos respecto de la implementación a fin de hacer que el prototipo funcione rápido. Quizá utilice un sistema operativo inapropiado, o un lenguaje de programación tan sólo porque cuenta con él y lo conoce; tal vez implementó un algoritmo ineficiente sólo para demostrar capacidad. Después de un tiempo, quizá se sienta cómodo con esas elecciones y olvide todas las razones por las que eran inadecuadas. La elección de algo menos que lo ideal ahora ha pasado a formar parte del sistema.
 ## 5. Spiral Model
 
 ### 5.1. Definition
