@@ -94,7 +94,7 @@ Sommerville identifies four fundamental activities common to software processes:
 
 These activities provide a general conceptual framework. They do not necessarily occur as strictly sequential phases; depending on the development process, they may overlap or be repeated.
 
-```
+```mermaid
 flowchart TD
     A["Software Specification"] --> B["Software Development"]
     B --> C["Software Validation"]
@@ -156,48 +156,6 @@ The resulting difficulties became associated with the term **software crisis**, 
 - Difficulties estimating and controlling progress.
 - Increasing maintenance complexity.
 
-An important historical event was the NATO Software Engineering Conference, held in Garmisch, Germany, from October 7 to 11, 1968.
-
-The expression _Software Engineering_ was deliberately selected by the conference organizers to emphasize the need for software production to be based on theoretical foundations and practical disciplines comparable to those established in traditional engineering fields.
-
-The conference discussions addressed software design, production, distribution, and service. Its report, edited by Peter Naur and Brian Randell, was published in January 1969.
-
-The report also documented disagreements among participants about the extent of the software crisis. Nevertheless, there was considerable concern about the gap between the complexity of software systems being demanded and the methods available to produce them reliably.
-
-### 4.2. Establishment of engineering methods
-
-During the 1970s and 1980s, various methods and techniques were developed to improve the organization and reliability of software production.
-
-Among the important developments identified by Sommerville are:
-
-- Structured programming.
-- Information hiding.
-- Object-oriented development.
-- Standardized modeling notations and development tools.
-
-These techniques contributed to the development of more structured approaches to software construction and design.
-
-Institutional development also advanced during this period. The IEEE Computer Society published its _Transactions on Software Engineering_ in 1972, and established a committee for software engineering standards in 1976.
-
-The subsequent development of lifecycle standards, including ISO/IEC 12207 in 1995, contributed to a more formalized understanding of software lifecycle processes.
-
-### 4.3. Agile development
-
-An important change occurred in 2001 with the publication of the Manifesto for Agile Software Development.
-
-Seventeen software development practitioners met at Snowbird, Utah, in February 2001, to establish an alternative to development approaches they considered excessively dependent on heavyweight processes and documentation.
-
-The manifesto established four values:
-
-1. Individuals and interactions over processes and tools.
-2. Working software over comprehensive documentation.
-3. Customer collaboration over contract negotiation.
-4. Responding to change over following a plan.
-
-Agile development emphasized collaboration, incremental delivery, continuous feedback, and adaptation to changing requirements.
-
-These values do not eliminate the importance of engineering discipline, documentation, or planning. They establish priorities for organizing software development.
-
 ### 4.4. Contemporary Software Engineering
 
 Modern Software Engineering addresses increasingly distributed systems, cloud infrastructure, security requirements, operational automation, and emerging computing technologies.
@@ -212,35 +170,4 @@ These developments illustrate that Software Engineering is an evolving disciplin
 
 
 ---
-
-##  References and Exact Source Locations
-###  Principal textbook
-
-**Sommerville, I. (2016).** _Software Engineering_ (10th ed., Global Edition). Pearson.
-- Chapter 1 — Introduction, pp. 17–42.
-- §1.1 — Professional Software Development, pp. 19–21.
-- §1.1.1 — Software Engineering, pp. 21–24.
-- §1.1.2 — Software Engineering Diversity, pp. 24–26.
-- §1.3.1 — An Insulin Pump Control System, pp. 32–34.
-[Publisher's official book page](https://www.pearson.com/en-us/subject-catalog/p/software-engineering/P200000003258/9780133943238)
-
-### Professional body of knowledge
-
-**IEEE Computer Society. (2025).** _Guide to the Software Engineering Body of Knowledge (SWEBOK Guide), Version 4.0a._
-- Introduction to the Guide, pp. xxxvii–xl.
-- §1 — What Is Software Engineering?, pp. xxxvii–xxxviii.
-- Discussion of the relationship between engineering and computer science, p. xxxviii.
-- Table I.1 — The 18 SWEBOK Knowledge Areas, p. xxxix.
-[Download the official PDF](https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf)
-
-[IEEE Computer Society — SWEBOK official page](https://www.computer.org/education/bodies-of-knowledge/software-engineering)
-
-### 7.3. Historical primary source
-
-**Naur, P., & Randell, B. (Eds.). (1969).** _Software Engineering: Report of a Conference Sponsored by the NATO Science Committee, Garmisch, Germany, 7th to 11th October 1968._ NATO Scientific Affairs Division.
-- §1 — Background of Conference, p. 13.
-- §2 — Software Engineering and Society, pp. 15–18.
-- §7.1 — Software: The State of the Art, pp. 119–122.
-[Access the complete conference report](http://homepages.cs.ncl.ac.uk/brian.randell/NATO/nato1968.PDF)
-
 
