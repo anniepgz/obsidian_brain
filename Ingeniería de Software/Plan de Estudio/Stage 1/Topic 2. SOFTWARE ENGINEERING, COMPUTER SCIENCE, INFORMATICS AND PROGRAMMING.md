@@ -78,7 +78,6 @@ Consequently, producing a program that works under its initial conditions does n
 
 Computing encompasses these areas and other related disciplines.
 
-![[topic2_relationships.png]]
 _Conceptual representation: the disciplines overlap and exchange knowledge; the diagram does not establish a strict academic hierarchy._
 
 ## Practical Application: University Enrollment System
