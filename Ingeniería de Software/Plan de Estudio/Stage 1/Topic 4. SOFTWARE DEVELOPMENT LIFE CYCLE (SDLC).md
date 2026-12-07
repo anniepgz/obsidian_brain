@@ -119,13 +119,6 @@ These activities are broader than individual SDLC phases. For example, software 
 
 Their organization depends on the selected development model. A waterfall approach structures them predominantly in sequence, whereas incremental development allows them to overlap and recur.
 
-```
-flowchart TD
-    A["Software Specification"] --> B["Software Development"]
-    B --> C["Software Validation"]
-    C --> D["Software Evolution"]
-    D -. "Changing requirements" .-> A
-```
 
 ## 6. Cross-Cutting Engineering Activities
 
