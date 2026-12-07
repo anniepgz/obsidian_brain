@@ -10,8 +10,6 @@ Software quality refers to the degree to which a software product satisfies esta
 
 Quality is not exclusively determined by whether a program executes correctly. A system can implement every requested function and still be considered deficient because it responds too slowly, exposes confidential information, fails under concurrent workloads, or becomes difficult to maintain.
 
-Ian Sommerville (2016), Chapter 24, §24.1, pp. 703–705, emphasizes that software quality must be evaluated through both functional behavior and non-functional characteristics.
-
 A fundamental distinction exists between:
 
 |Concept|Meaning|
