@@ -88,13 +88,9 @@ The scope of Software Engineering includes the technical and organizational acti
 Sommerville identifies four fundamental activities common to software processes:
 
 1. **Software specification:** Establishing the system's functionality and operational constraints through collaboration between customers and engineers.
-    
 2. **Software development:** Designing and implementing the specified system.
-    
 3. **Software validation:** Evaluating whether the resulting software satisfies customer requirements.
-    
 4. **Software evolution:** Modifying the product to accommodate changing requirements and operational conditions.
-    
 
 These activities provide a general conceptual framework. They do not necessarily occur as strictly sequential phases; depending on the development process, they may overlap or be repeated.
 
@@ -153,17 +149,11 @@ The development practices available at the time were insufficient to manage some
 The resulting difficulties became associated with the term **software crisis**, referring to problems such as:
 
 - Failure to meet specified requirements.
-    
-- Unreliable system behavior.
-    
+- Unreliable system behavior. 
 - Development costs exceeding estimates.
-    
 - Delayed delivery.
-    
 - Difficulties estimating and controlling progress.
-    
 - Increasing maintenance complexity.
-    
 
 An important historical event was the NATO Software Engineering Conference, held in Garmisch, Germany, from October 7 to 11, 1968.
 
@@ -180,13 +170,9 @@ During the 1970s and 1980s, various methods and techniques were developed to imp
 Among the important developments identified by Sommerville are:
 
 - Structured programming.
-    
 - Information hiding.
-    
 - Object-oriented development.
-    
 - Standardized modeling notations and development tools.
-    
 
 These techniques contributed to the development of more structured approaches to software construction and design.
 
@@ -203,13 +189,9 @@ Seventeen software development practitioners met at Snowbird, Utah, in February 
 The manifesto established four values:
 
 1. Individuals and interactions over processes and tools.
-    
 2. Working software over comprehensive documentation.
-    
 3. Customer collaboration over contract negotiation.
-    
 4. Responding to change over following a plan.
-    
 
 Agile development emphasized collaboration, incremental delivery, continuous feedback, and adaptation to changing requirements.
 
@@ -222,11 +204,8 @@ Modern Software Engineering addresses increasingly distributed systems, cloud in
 The latest SWEBOK release used in this lesson, version 4.0a (September 2025), reflects these developments through several changes:
 
 - Software Architecture, Software Security, and Software Engineering Operations are recognized as dedicated Knowledge Areas.
-    
 - Agile and DevOps practices are integrated across multiple areas.
-    
 - Artificial intelligence, machine learning, and Internet of Things concepts are incorporated into the foundation knowledge areas.
-    
 
 These developments illustrate that Software Engineering is an evolving discipline whose methods and professional knowledge must adapt to changes in technology and the environments in which software operates.
 
@@ -241,9 +220,7 @@ The system collects information from a sensor, processes the measurements throug
 The textbook identifies two essential high-level requirements:
 
 1. The system must be available to deliver insulin when required.
-    
 2. It must operate reliably and deliver the correct amount of insulin according to the current blood sugar level.
-    
 
 Its hardware architecture includes a sensor, controller, clock, pump, alarm, and display. The controller processes sensor readings and determines the pump commands.
 
@@ -251,54 +228,27 @@ The textbook's model also specifies that a single pulse from the controller prod
 
 This case demonstrates why Software Engineering requires more than implementing functionality. The development process must address requirements specification, system behavior, dependability, safety, and validation. Incorrect software behavior could directly compromise the intended operation of the medical device.
 
-## 6. Conclusion
-
-Software Engineering is an engineering discipline concerned with the systematic production, operation, and evolution of software systems. Its emergence was motivated by the increasing complexity of software and the inability of informal development practices to provide sufficiently predictable results for large projects.
-
-Its objectives involve satisfying requirements, ensuring quality, managing complexity, controlling resources, and supporting long-term maintenance. Its scope consequently includes the entire software lifecycle, as well as the professional, managerial, economic, and technical knowledge required to produce dependable products.
-
-Its historical evolution, from the concerns discussed at the 1968 NATO conference to contemporary cloud, Agile, DevOps, security, and AI-related practices, demonstrates that the discipline is continuously adapting while retaining its fundamental engineering purpose.
-
-The central distinction to retain is that programming implements software functionality, whereas Software Engineering establishes the technical and organizational framework required to develop and sustain software products.
 
 ---
 
-## 7. References and Exact Source Locations
-
-The following references identify the material used in this lesson. Page numbers refer to the printed pagination of the corresponding editions.
-
-### 7.1. Principal textbook
+##  References and Exact Source Locations
+###  Principal textbook
 
 **Sommerville, I. (2016).** _Software Engineering_ (10th ed., Global Edition). Pearson.
-
 - Chapter 1 — Introduction, pp. 17–42.
-    
 - §1.1 — Professional Software Development, pp. 19–21.
-    
 - §1.1.1 — Software Engineering, pp. 21–24.
-    
 - §1.1.2 — Software Engineering Diversity, pp. 24–26.
-    
 - §1.3.1 — An Insulin Pump Control System, pp. 32–34.
-    
-
 [Publisher's official book page](https://www.pearson.com/en-us/subject-catalog/p/software-engineering/P200000003258/9780133943238)
 
-### 7.2. Professional body of knowledge
+### Professional body of knowledge
 
 **IEEE Computer Society. (2025).** _Guide to the Software Engineering Body of Knowledge (SWEBOK Guide), Version 4.0a._
-
-Exact sections used:
-
 - Introduction to the Guide, pp. xxxvii–xl.
-    
 - §1 — What Is Software Engineering?, pp. xxxvii–xxxviii.
-    
 - Discussion of the relationship between engineering and computer science, p. xxxviii.
-    
 - Table I.1 — The 18 SWEBOK Knowledge Areas, p. xxxix.
-    
-
 [Download the official PDF](https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf)
 
 [IEEE Computer Society — SWEBOK official page](https://www.computer.org/education/bodies-of-knowledge/software-engineering)
@@ -306,60 +256,9 @@ Exact sections used:
 ### 7.3. Historical primary source
 
 **Naur, P., & Randell, B. (Eds.). (1969).** _Software Engineering: Report of a Conference Sponsored by the NATO Science Committee, Garmisch, Germany, 7th to 11th October 1968._ NATO Scientific Affairs Division.
-
-Exact sections used:
-
 - §1 — Background of Conference, p. 13.
-    
 - §2 — Software Engineering and Society, pp. 15–18.
-    
 - §7.1 — Software: The State of the Art, pp. 119–122.
-    
-
 [Access the complete conference report](http://homepages.cs.ncl.ac.uk/brian.randell/NATO/nato1968.PDF)
 
-### 7.4. Standards and terminology
 
-**IEEE. (1990).** _IEEE Std 610.12-1990: IEEE Standard Glossary of Software Engineering Terminology._
-
-- Entry: Software Engineering, p. 67.
-    
-- Historical definition reproduced in SWEBOK v4.0a, p. xxxvii.
-    
-- The 1990 standard is superseded; it should not be presented as the current active edition.
-    
-
-[IEEE standard status](https://standards.ieee.org/ieee/610.12/855/)
-
-**ISO/IEC/IEEE. (2017).** _ISO/IEC/IEEE 24765:2017 — Systems and Software Engineering: Vocabulary._
-
-[Official standard information](https://www.iso.org/standard/71952.html)
-
-### 7.5. Agile development
-
-**Beck, K., et al. (2001).** _Manifesto for Agile Software Development._
-
-[Official manifesto](https://agilemanifesto.org/)
-
-[Official history of the manifesto](https://agilemanifesto.org/history)
-
----
-
-## 8. Assessment
-
-1. Explain the meaning of the systematic, disciplined, and quantifiable characteristics in the IEEE definition.
-    
-2. Establish the conceptual distinction between Computer Science, programming, and Software Engineering.
-    
-3. Explain why the software crisis contributed to the emergence of Software Engineering as a distinct discipline.
-    
-4. Identify the fundamental activities of a software process according to Sommerville.
-    
-5. Explain the relationship between software quality, economic constraints, and maintainability.
-    
-6. Describe the significance of the 1968 NATO conference and the subsequent evolution of the discipline.
-    
-7. Using the insulin pump system, explain why functional implementation alone is insufficient to establish software correctness and safety.
-    
-
-**Mastery criterion:** You should be able to explain the discipline, identify its boundaries, discuss its historical origins, and analyze why engineering methods are required for the development of dependable software products.
