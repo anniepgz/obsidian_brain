@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ingeniería de Software/Plan de Estudio/Guía.md",
+                "file": "Ingeniería de Software/Plan de Estudio/Study Guide.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Guía"
+              "title": "Study Guide"
             }
           }
         ],
@@ -204,7 +204,7 @@
   "active": "baca37527012e9b3",
   "lastOpenFiles": [
     "nota prueba.md",
-    "Ingeniería de Software/Plan de Estudio/Guía.md",
+    "Ingeniería de Software/Plan de Estudio/Study Guide.md",
     "Ingeniería de Software/Proyecto Ernesto_Gym",
     "Ingeniería de Software/Plan de Estudio",
     "Ingeniería de Software/Proyecto Ernesto_Gym.md",
