@@ -348,13 +348,13 @@ The 2020 Scrum Guide uses the term _accountabilities_ rather than treating these
 
 Scrum establishes five events, with the Sprint acting as the container for the other four.
 
-|Event|Purpose|Duration|
-|---|---|---|
-|Sprint|Produces a valuable Increment within a fixed timeframe.|One month or less.|
-|Sprint Planning|Establishes the Sprint Goal and selects the work to be performed.|Up to 8 hours for a one-month Sprint.|
-|Daily Scrum|Inspects progress toward the Sprint Goal and adapts the immediate work plan.|15 minutes.|
-|Sprint Review|Evaluates the Sprint outcome with stakeholders and considers future adaptations.|Up to 4 hours for a one-month Sprint.|
-|Sprint Retrospective|Identifies improvements to the team's quality and effectiveness.|Up to 3 hours for a one-month Sprint.|
+| Event                | Purpose                                                                          | Duration                              |
+| -------------------- | -------------------------------------------------------------------------------- | ------------------------------------- |
+| Sprint               | Produces a valuable Increment within a fixed timeframe.                          | One month or less.                    |
+| Sprint Planning      | Establishes the Sprint Goal and selects the work to be performed.                | Up to 8 hours for a one-month Sprint. |
+| Daily Scrum          | Inspects progress toward the Sprint Goal and adapts the immediate work plan.     | 15 minutes.                           |
+| Sprint Review        | Evaluates the Sprint outcome with stakeholders and considers future adaptations. | Up to 4 hours for a one-month Sprint. |
+| Sprint Retrospective | Identifies improvements to the team's quality and effectiveness.                 | Up to 3 hours for a one-month Sprint. |
 
 Shorter Sprints generally require shorter timeboxes for the corresponding events.
 
