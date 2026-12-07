@@ -81,12 +81,9 @@ This consideration becomes especially important in safety-critical systems, wher
 
 **Reference:** Sommerville (2016), Chapter 1, §1.1.1, pp. 21–23; SWEBOK Guide v4.0a, Introduction, pp. xxxvii–xxxix.
 
-![[mermaid-diagram.png]]
 ## 3. Scope of Software Engineering
 
 The scope of Software Engineering includes the technical and organizational activities required to specify, construct, verify, operate, and evolve software products.
-
-![[mermaid-diagram (2).png]]
 
 Sommerville identifies four fundamental activities common to software processes:
 
@@ -143,7 +140,7 @@ This classification demonstrates that the discipline extends beyond programming 
 
 The historical development of Software Engineering is closely connected to the increasing complexity of computing systems and the need for more reliable software production practices.
 
-![[mermaid-diagram (1).png]]
+
 ### 4.1. Origins and the software crisis
 
 During the early development of computing, software was generally produced for comparatively specialized systems. As computational capabilities increased, organizations began requiring larger applications with more complex functionality and extensive interactions.
