@@ -493,15 +493,15 @@ It is especially important to recognize that Agile, Scrum, and Kanban operate at
 
 The selection of a development approach depends on the characteristics and constraints of the project rather than on the popularity of a particular methodology.
 
-|Project characteristics|Possible approach|
-|---|---|
-|Stable requirements and formal documentation requirements|Waterfall or another plan-driven model.|
-|Need to deliver functionality progressively|Incremental development.|
-|Requirements and design need continuous refinement|Iterative development.|
-|Significant technical uncertainty and high project risks|Spiral Model.|
-|Frequently changing requirements and continuous customer feedback|Agile approaches.|
-|Product development organized around fixed-length delivery cycles|Scrum.|
-|Continuous incoming work and priority changes|Kanban.|
+| Project characteristics                                           | Possible approach                       |
+| ----------------------------------------------------------------- | --------------------------------------- |
+| Stable requirements and formal documentation requirements         | Waterfall or another plan-driven model. |
+| Need to deliver functionality progressively                       | Incremental development.                |
+| Requirements and design need continuous refinement                | Iterative development.                  |
+| Significant technical uncertainty and high project risks          | Spiral Model.                           |
+| Frequently changing requirements and continuous customer feedback | Agile approaches.                       |
+| Product development organized around fixed-length delivery cycles | Scrum.                                  |
+| Continuous incoming work and priority changes                     | Kanban.                                 |
 
 Hybrid approaches are also common. For example, an organization may maintain a formally approved architecture and requirements baseline while using Scrum for development and Kanban for operational support.
 
