@@ -78,44 +78,22 @@ Consequently, producing a program that works under its initial conditions does n
 
 Computing encompasses these areas and other related disciplines.
 
-```
-flowchart TD
-    A["COMPUTING"] --> B["Computer Science"]
-    A --> C["Software Engineering"]
-    A --> D["Computer Engineering"]
-    A --> E["Information Systems and IT"]
-
-    B --> F["Algorithms and Computational Theory"]
-    B --> G["Programming Languages"]
-    F --> C
-    G --> C
-
-    H["Programming"] --> I["Implementation"]
-    I --> C
-    I --> B
-
-    J["Informatics"] -.-> A
-    J -.-> B
-```
-
+![[topic2_relationships.png]]
 _Conceptual representation: the disciplines overlap and exchange knowledge; the diagram does not establish a strict academic hierarchy._
 
-## 7. Practical Application: University Enrollment System
+## Practical Application: University Enrollment System
 
 Consider the development of a university enrollment application that manages students, courses, academic records, and timetable restrictions.
 
 Each field contributes differently:
 
-|Field|Contribution|
-|---|---|
-|Informatics|Defines how academic information and relationships are represented and processed.|
-|Computer Science|Develops the algorithms required for operations such as timetable conflict detection and data processing.|
-|Programming|Implements these algorithms and system functionality using a programming language.|
-|Software Engineering|Establishes requirements, architecture, development procedures, testing, security, and maintenance.|
-|Computing|Encompasses the broader technological environment, including hardware, software, databases, and networks.|
-
-For example, detecting overlapping class schedules requires an algorithm that compares time intervals. Computer Science provides the computational reasoning, programming implements the solution, and Software Engineering ensures that the functionality integrates correctly into the complete application and remains maintainable.
-
+| Field                | Contribution                                                                                              |
+| -------------------- | --------------------------------------------------------------------------------------------------------- |
+| Informatics          | Defines how academic information and relationships are represented and processed.                         |
+| Computer Science     | Develops the algorithms required for operations such as timetable conflict detection and data processing. |
+| Programming          | Implements these algorithms and system functionality using a programming language.                        |
+| Software Engineering | Establishes requirements, architecture, development procedures, testing, security, and maintenance.       |
+| Computing            | Encompasses the broader technological environment, including hardware, software, databases, and networks. |
 This demonstrates that the disciplines are complementary rather than interchangeable.
 
 ---

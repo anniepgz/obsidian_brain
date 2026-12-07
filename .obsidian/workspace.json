@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ingeniería de Software/Plan de Estudio/Stage 1/Topic 2. SOFTWARE ENGINEERING, COMPUTER SCIENCE, INFORMATICS AND PROGRAMMING.md",
+                "file": "Ingeniería de Software/Plan de Estudio/Study Guide.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Topic 2. SOFTWARE ENGINEERING, COMPUTER SCIENCE, INFORMATICS AND PROGRAMMING"
+              "title": "Study Guide"
             }
           }
         ],
@@ -226,13 +226,16 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "mermaid-flow:Mermaid Flow Editor": false,
+      "obsidian-excalidraw-plugin:New drawing": false
     }
   },
   "active": "cccd229b65411e5d",
   "lastOpenFiles": [
-    "Ingeniería de Software/Plan de Estudio/Study Guide.md",
     "Ingeniería de Software/Plan de Estudio/Stage 1/Topic 2. SOFTWARE ENGINEERING, COMPUTER SCIENCE, INFORMATICS AND PROGRAMMING.md",
+    "topic2_relationships.png",
+    "Ingeniería de Software/Plan de Estudio/Study Guide.md",
     "Ingeniería de Software/Plan de Estudio/Stage 1/Topic 1. INTRODUCTION TO SOFTWARE ENGINEERING.md",
     "Ingeniería de Software/Plan de Estudio/Stage 1",
     "mermaid-diagram.png",
