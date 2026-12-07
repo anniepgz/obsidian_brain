@@ -42,15 +42,10 @@ The model is associated with the work of Winston W. Royce (1970), which describe
 Its classical representation divides development into five principal phases:
 
 1. Requirements analysis and definition.
-    
 2. System and software design.
-    
 3. Implementation and unit testing.
-    
 4. Integration and system testing.
-    
 5. Operation and maintenance.
-    
 
 ### 2.2. Process structure
 
