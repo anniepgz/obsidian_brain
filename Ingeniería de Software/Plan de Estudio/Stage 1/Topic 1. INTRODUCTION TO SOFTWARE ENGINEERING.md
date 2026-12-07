@@ -156,48 +156,6 @@ The resulting difficulties became associated with the term **software crisis**, 
 - Difficulties estimating and controlling progress.
 - Increasing maintenance complexity.
 
-An important historical event was the NATO Software Engineering Conference, held in Garmisch, Germany, from October 7 to 11, 1968.
-
-The expression _Software Engineering_ was deliberately selected by the conference organizers to emphasize the need for software production to be based on theoretical foundations and practical disciplines comparable to those established in traditional engineering fields.
-
-The conference discussions addressed software design, production, distribution, and service. Its report, edited by Peter Naur and Brian Randell, was published in January 1969.
-
-The report also documented disagreements among participants about the extent of the software crisis. Nevertheless, there was considerable concern about the gap between the complexity of software systems being demanded and the methods available to produce them reliably.
-
-### 4.2. Establishment of engineering methods
-
-During the 1970s and 1980s, various methods and techniques were developed to improve the organization and reliability of software production.
-
-Among the important developments identified by Sommerville are:
-
-- Structured programming.
-- Information hiding.
-- Object-oriented development.
-- Standardized modeling notations and development tools.
-
-These techniques contributed to the development of more structured approaches to software construction and design.
-
-Institutional development also advanced during this period. The IEEE Computer Society published its _Transactions on Software Engineering_ in 1972, and established a committee for software engineering standards in 1976.
-
-The subsequent development of lifecycle standards, including ISO/IEC 12207 in 1995, contributed to a more formalized understanding of software lifecycle processes.
-
-### 4.3. Agile development
-
-An important change occurred in 2001 with the publication of the Manifesto for Agile Software Development.
-
-Seventeen software development practitioners met at Snowbird, Utah, in February 2001, to establish an alternative to development approaches they considered excessively dependent on heavyweight processes and documentation.
-
-The manifesto established four values:
-
-1. Individuals and interactions over processes and tools.
-2. Working software over comprehensive documentation.
-3. Customer collaboration over contract negotiation.
-4. Responding to change over following a plan.
-
-Agile development emphasized collaboration, incremental delivery, continuous feedback, and adaptation to changing requirements.
-
-These values do not eliminate the importance of engineering discipline, documentation, or planning. They establish priorities for organizing software development.
-
 ### 4.4. Contemporary Software Engineering
 
 Modern Software Engineering addresses increasingly distributed systems, cloud infrastructure, security requirements, operational automation, and emerging computing technologies.
