@@ -81,9 +81,12 @@ This consideration becomes especially important in safety-critical systems, wher
 
 **Reference:** Sommerville (2016), Chapter 1, §1.1.1, pp. 21–23; SWEBOK Guide v4.0a, Introduction, pp. xxxvii–xxxix.
 
+![[mermaid-diagram.png]]
 ## 3. Scope of Software Engineering
 
 The scope of Software Engineering includes the technical and organizational activities required to specify, construct, verify, operate, and evolve software products.
+
+![[mermaid-diagram (2).png]]
 
 Sommerville identifies four fundamental activities common to software processes:
 
@@ -140,6 +143,7 @@ This classification demonstrates that the discipline extends beyond programming 
 
 The historical development of Software Engineering is closely connected to the increasing complexity of computing systems and the need for more reliable software production practices.
 
+![[mermaid-diagram (1).png]]
 ### 4.1. Origins and the software crisis
 
 During the early development of computing, software was generally produced for comparatively specialized systems. As computational capabilities increased, organizations began requiring larger applications with more complex functionality and extensive interactions.
@@ -208,25 +212,6 @@ The latest SWEBOK release used in this lesson, version 4.0a (September 2025), re
 - Artificial intelligence, machine learning, and Internet of Things concepts are incorporated into the foundation knowledge areas.
 
 These developments illustrate that Software Engineering is an evolving discipline whose methods and professional knowledge must adapt to changes in technology and the environments in which software operates.
-
-**Historical references:** Sommerville (2016), Chapter 1, p. 19; Naur and Randell (1969), §§1–2 and §7.1, pp. 13–18 and 119–122; SWEBOK Guide v4.0a, Introduction, pp. xxxvii–xxxix; Agile Manifesto (2001).
-
-## 5. Application of Software Engineering: A Safety-Critical Example
-
-Sommerville presents a portable insulin pump control system as an example of an embedded software system (Chapter 1, §1.3.1, pp. 32–34).
-
-The system collects information from a sensor, processes the measurements through a controller, calculates the required insulin dose, and generates commands for the delivery pump.
-
-The textbook identifies two essential high-level requirements:
-
-1. The system must be available to deliver insulin when required.
-2. It must operate reliably and deliver the correct amount of insulin according to the current blood sugar level.
-
-Its hardware architecture includes a sensor, controller, clock, pump, alarm, and display. The controller processes sensor readings and determines the pump commands.
-
-The textbook's model also specifies that a single pulse from the controller produces one unit of insulin delivery. Consequently, the controller must generate the appropriate number of pulses to achieve the calculated dose.
-
-This case demonstrates why Software Engineering requires more than implementing functionality. The development process must address requirements specification, system behavior, dependability, safety, and validation. Incorrect software behavior could directly compromise the intended operation of the medical device.
 
 
 ---
