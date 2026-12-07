@@ -24,7 +24,6 @@ These dimensions are complementary. Correct functionality does not compensate fo
 Software quality must be evaluated according to the system's intended purpose and the expectations of its stakeholders.
 
 For example, consider two systems:
-
 1. A banking application must prioritize transaction correctness, confidentiality, integrity, availability, and traceability.
 2. A video game may place greater emphasis on responsiveness, performance efficiency, interaction capability, and compatibility with supported hardware.
 
