@@ -35,12 +35,12 @@ This distinction is important because requirements must communicate effectively 
 
 Requirements Engineering involves several interconnected activities. Sommerville identifies three principal activities in the requirements process, supported by requirements management.
 
-|Activity|Purpose|
-|---|---|
-|Elicitation and analysis|Discover stakeholder needs, investigate the application domain, and examine requirements.|
-|Specification|Document the requirements in a structured and understandable form.|
-|Validation|Check whether the documented requirements accurately represent the system stakeholders need.|
-|Requirements management|Control modifications, maintain consistency, and track requirements throughout development.|
+| Activity                 | Purpose                                                                                      |
+| ------------------------ | -------------------------------------------------------------------------------------------- |
+| Elicitation and analysis | Discover stakeholder needs, investigate the application domain, and examine requirements.    |
+| Specification            | Document the requirements in a structured and understandable form.                           |
+| Validation               | Check whether the documented requirements accurately represent the system stakeholders need. |
+| Requirements management  | Control modifications, maintain consistency, and track requirements throughout development.  |
 
 The process can be represented as follows:
 
@@ -71,13 +71,9 @@ Identifying software requirements is considerably more complex than simply askin
 Several conditions make the process difficult:
 
 **Stakeholder uncertainty:** Users may understand their problems but lack the technical knowledge or precision required to express the desired system behavior.
-
 **Conflicting expectations:** Different stakeholders may have incompatible objectives, priorities, or interpretations of the same functionality.
-
 **Incomplete information:** Important operational rules, exceptional situations, and organizational constraints may remain undiscovered during initial discussions.
-
 **Changing requirements:** Organizational procedures, technologies, regulations, and stakeholder expectations can evolve during development.
-
 **Communication problems:** Stakeholders and developers frequently use different terminology, which can produce misunderstandings when translating business needs into technical specifications.
 
 Failure to address these problems can result in incorrect implementations, unnecessary development costs, architectural modifications, and software that does not satisfy its intended purpose.
