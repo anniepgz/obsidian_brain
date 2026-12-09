@@ -63,13 +63,9 @@ Both perspectives represent legitimate interests that must be considered during 
 According to the IREB CPRE Foundation Level Syllabus (2026), §4.3, p. 34, conflict resolution involves four activities:
 
 1. **Conflict identification:** Recognize incompatible requirements or stakeholder expectations.
-    
 2. **Conflict analysis:** Investigate the origin, implications, and interests associated with the disagreement.
-    
 3. **Conflict resolution:** Establish an acceptable decision through an appropriate resolution technique.
-    
 4. **Documentation:** Record the decisions and their justification.
-    
 
 Common resolution techniques include agreement, compromise, voting, overruling by an authorized decision-maker, and defining alternative solution variants.
 
@@ -79,7 +75,7 @@ The objective is not necessarily to satisfy every stakeholder preference. It is 
 
 Requirements analysis, prioritization, and negotiation are interconnected activities within Requirements Engineering.
 
-```
+```mermaid
 flowchart TD
     A["Collected Requirements"]
     B["Requirements Analysis"]
