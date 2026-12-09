@@ -15,8 +15,6 @@ During analysis, requirements engineers examine several aspects:
 
 For example, a university may request that students enroll in courses while also requiring that enrollment be restricted to students who have completed specific prerequisites. These requirements must be analyzed together to establish their logical relationship and prevent contradictory system behavior.
 
-**Reference:** Sommerville (2016), _Software Engineering_, 10th Edition, Chapter 4, §4.3, pp. 113–114; IREB (2026), CPRE Foundation Level Syllabus v3.3.0, §3.8, pp. 29–30.
-
 ## 2. Requirements Prioritization
 
 Not all requirements possess the same importance or urgency. Requirements prioritization establishes their relative significance to determine which should receive attention first or be included in particular development increments.
