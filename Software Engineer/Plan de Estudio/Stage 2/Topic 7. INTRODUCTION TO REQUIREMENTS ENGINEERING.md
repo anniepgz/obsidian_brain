@@ -1,35 +1,22 @@
-# STAGE 2 — REQUIREMENTS ENGINEERING AND SYSTEMS ANALYSIS
-
-# TOPIC 7. INTRODUCTION TO REQUIREMENTS ENGINEERING
-
 ## 1. Definition and Purpose
 
-Requirements Engineering (RE) is the discipline concerned with discovering, analyzing, documenting, validating, and managing the requirements of a software system.
-
-According to Ian Sommerville (2016), requirements describe the services that a system must provide and the constraints governing its operation and implementation.
+Requirements Engineering (RE) is the discipline concerned with discovering, analyzing, documenting, validating, and managing the requirements of a software system. Requirements describe the services that a system must provide and the constraints governing its operation and implementation.
 
 Requirements Engineering establishes the connection between stakeholder expectations and the technical work performed by software engineers. Its purpose is to ensure that the system being developed addresses the actual problem rather than merely implementing an initially assumed solution.
 
 The fundamental objectives are:
 
 - Understand stakeholder needs and the application domain.
-    
 - Establish the functionality and constraints of the proposed system.
-    
 - Resolve ambiguities and inconsistencies in stakeholder expectations.
-    
 - Produce an agreed specification that guides development.
-    
 - Control requirement changes throughout the software lifecycle.
-    
 
 **Source:** Sommerville (2016), _Software Engineering_, 10th Edition, Chapter 4, p. 102.
 
 ## 2. Requirements and Stakeholders
 
-A **stakeholder** is an individual, group, or organization that has an interest in, or is affected by, the resulting software system.
-
-Stakeholders may include customers, end-users, administrators, developers, system operators, organizational managers, and regulatory authorities.
+A **stakeholder** is an individual, group, or organization that has an interest in, or is affected by, the resulting software system. Stakeholders may include customers, end-users, administrators, developers, system operators, organizational managers, and regulatory authorities.
 
 Their perspectives are not necessarily identical. A customer may prioritize business objectives, end-users may emphasize operational functionality, and developers may identify technical restrictions that affect implementation.
 
@@ -38,7 +25,6 @@ Requirements Engineering must reconcile these perspectives into a coherent descr
 Two fundamental levels of requirements are distinguished:
 
 **User requirements:** High-level statements describing the services expected by users and the constraints under which the system must operate. They should be understandable to customers and other non-technical stakeholders.
-
 **System requirements:** Detailed descriptions of the system's functions, operational behavior, and constraints. They provide a more precise technical basis for implementation and verification.
 
 This distinction is important because requirements must communicate effectively with both stakeholders and development teams.
@@ -58,7 +44,7 @@ Requirements Engineering involves several interconnected activities. Sommerville
 
 The process can be represented as follows:
 
-```
+```mermaid
 flowchart TD
     A["Requirements Elicitation and Analysis"]
     B["Requirements Specification"]
@@ -101,51 +87,19 @@ Failure to address these problems can result in incorrect implementations, unnec
 ## 5. Practical Context: University Enrollment System
 
 Consider a university commissioning a software application to manage student enrollment.
-
 The institution initially requests a system that allows students to register for courses online.
-
 However, this statement alone is insufficient to guide development. Requirements engineers must investigate the actual academic procedures.
 
 They need to establish questions such as:
 
 - Which students are authorized to enroll?
-    
 - What prerequisites must be satisfied?
-    
 - How are course capacity limits enforced?
-    
 - How are timetable conflicts handled?
-    
 - Which academic personnel can modify enrollment records?
-    
 - During which periods is registration permitted?
-    
 
 The answers establish the actual requirements that developers must understand before designing the system.
 
 This illustrates the central purpose of Requirements Engineering: transforming an initial problem description into an agreed and sufficiently precise understanding of the software that must be developed.
 
-## 6. Reference Material
-
-**Principal textbook**
-
-Sommerville, I. (2016). _Software Engineering_ (10th ed.). Pearson.
-
-- Chapter 4 — Requirements Engineering, pp. 102–134.
-    
-- §4.1 — Functional and Non-functional Requirements, pp. 105–110.
-    
-- §4.2 — Requirements Engineering Processes, pp. 111–112.
-    
-- §4.3 — Requirements Elicitation, pp. 112–119.
-    
-
-[Publisher's official book page](https://www.pearson.com/en-us/subject-catalog/p/software-engineering/P200000003258/9780133943030)
-
-**Professional standard**
-
-ISO/IEC/IEEE 29148:2018 — _Systems and Software Engineering: Life Cycle Processes — Requirements Engineering._
-
-Establishes requirements engineering processes, requirement characteristics, and the information products associated with requirements development and management.
-
-[Official ISO standard page](https://www.iso.org/standard/72089.html)
