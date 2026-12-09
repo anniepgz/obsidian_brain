@@ -36,9 +36,6 @@ In practice, semi-structured interviews combine both approaches.
 **Limitations:** Results depend on the interviewer's preparation and ability to interpret responses. Stakeholders may omit implicit knowledge or misunderstand technical questions.
 
 _Example:_ Interviewing university administrators to understand academic enrollment procedures, course restrictions, and student record management.
-
-**Source:** Sommerville (2016), Chapter 4, §4.3.1.1, pp. 115–116; IREB (2025), _Requirements Elicitation Handbook_, §3.1.1.1.
-
 #### B. Surveys and Questionnaires
 
 Surveys collect information from multiple stakeholders through a structured set of questions, usually distributed electronically or on paper.
