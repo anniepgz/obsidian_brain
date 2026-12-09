@@ -14,8 +14,6 @@ Elicitation is not simply asking customers what they want. Stakeholders may have
 
 Consequently, requirements engineers must combine different information-gathering techniques.
 
-**Source:** Sommerville (2016), Chapter 4, §4.3, pp. 112–119; ISO/IEC/IEEE 29148:2018, §3.1.20.
-
 ### 1.2. Requirements Elicitation Techniques
 
 Four particularly important techniques are interviews, surveys, observation, and requirements workshops.
