@@ -193,8 +193,6 @@ Common types include:
 
 Constraints must be identified early because they can substantially influence architectural design, technology selection, implementation decisions, and project feasibility.
 
-**Source:** ISO/IEC/IEEE 29148:2018, §3.1.19, defines a requirement as a statement expressing a need together with its associated constraints and conditions. Sommerville (2016), §4.1.2, pp. 107–109, discusses implementation, organizational, and external constraints within non-functional requirements.
-
 ### 2.4. Comparative Classification
 
 |Aspect|Functional requirements|Non-functional requirements|Constraints|
