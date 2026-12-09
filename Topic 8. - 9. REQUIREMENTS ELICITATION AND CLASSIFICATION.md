@@ -85,22 +85,19 @@ A typical workshop involves a facilitator, stakeholders, a recorder, and a works
 
 **Limitations:** Its effectiveness depends on preparation, appropriate stakeholder participation, and effective facilitation. Differences in organizational authority can also influence the discussion.
 
-_Example:_ Organizing a workshop involving university administrators, students, academic coordinators, and developers to agree on enrollment rules and system functionality.
-
-**Source:** IREB (2025), _Requirements Elicitation Handbook_, §3.1.3.1, pp. 85–87.
-
 ### 1.3. Comparison of Elicitation Techniques
 
-|Technique|Most suitable application|Main limitation|
-|---|---|---|
-|Interviews|Detailed investigation of individual stakeholder needs.|Dependence on communication and interpretation.|
-|Surveys|Gathering information from large stakeholder populations.|Limited clarification and possible response bias.|
-|Observation|Discovering actual workflows and implicit requirements.|Time consumption and observer bias.|
-|Workshops|Reconciling expectations and establishing shared requirements.|Coordination and facilitation complexity.|
+| Technique   | Most suitable application                                      | Main limitation                                   |
+| ----------- | -------------------------------------------------------------- | ------------------------------------------------- |
+| Interviews  | Detailed investigation of individual stakeholder needs.        | Dependence on communication and interpretation.   |
+| Surveys     | Gathering information from large stakeholder populations.      | Limited clarification and possible response bias. |
+| Observation | Discovering actual workflows and implicit requirements.        | Time consumption and observer bias.               |
+| Workshops   | Reconciling expectations and establishing shared requirements. | Coordination and facilitation complexity.         |
+|             |                                                                |                                                   |
 
 These techniques should not be considered mutually exclusive. Combining them generally provides a more complete understanding of the application domain.
 
-```
+```mermaid
 flowchart TD
     A["Stakeholders and Existing Information"]
     A --> B["Interviews"]
