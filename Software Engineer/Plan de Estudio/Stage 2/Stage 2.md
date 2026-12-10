@@ -5,5 +5,7 @@
 - [[Topic 11. INTRODUCTION TO REQUIREMENTS ENGINEERING. Requirements documentation, specification, and management]]
 - [[Topic 12. USER STORIES, USE CASES, AND ACCEPTANCE CRITERIA]]
 - [[Topic 13 - 14.  REQUIREMENTS VERIFICATION, VALIDATION, TRACEABILITY, AND CHANGE MANAGEMENT]]
+- [[Topic 15. DOMAIN ANALYSIS]]
+- [[Topic 16. BUSINESS PROCESS MODELING (BPMN and Workflows)]]
 
 %% End Waypoint %%
