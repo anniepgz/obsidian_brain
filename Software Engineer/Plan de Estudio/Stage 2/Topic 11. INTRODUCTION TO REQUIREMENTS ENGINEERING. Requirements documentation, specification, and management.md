@@ -1,7 +1,3 @@
-INTRODUCTION TO REQUIREMENTS ENGINEERING
-
-**Requirements documentation, specification, and management**
-
 ## 1. Requirements Engineering
 
 Requirements Engineering (RE) is the discipline concerned with discovering, analyzing, documenting, validating, and managing the requirements of a software system.
@@ -104,7 +100,7 @@ ISO/IEC/IEEE 29148:2018, Clause 7, identifies four principal requirements inform
 
 These documents form a requirements hierarchy, in which higher-level needs are progressively translated into more detailed technical requirements.
 
-```
+```mermaid
 flowchart TD
     A["Business Requirements<br/>BRS"]
     B["Stakeholder Requirements<br/>StRS"]
@@ -138,17 +134,11 @@ It constitutes the principal technical specification against which software desi
 The SRS performs several functions:
 
 - Establishes an agreed description of the software to be delivered.
-    
 - Defines the boundaries and scope of the software product.
-    
 - Communicates functional and non-functional requirements.
-    
 - Provides a foundation for architectural and implementation decisions.
-    
 - Establishes the basis for software testing and acceptance.
-    
 - Supports future maintenance and requirements evolution.
-    
 
 According to Sommerville (§4.4.4, pp. 126–128), the requirements document must accommodate several different audiences. Its level of detail therefore depends on the complexity, criticality, and development organization of the project.
 
@@ -362,15 +352,10 @@ Graphical representations supplement textual requirements by describing system s
 Common examples include:
 
 - UML use case diagrams for identifying system functions and actors.
-    
 - Sequence diagrams for describing interactions over time.
-    
 - Activity diagrams for representing workflows.
-    
 - State machine diagrams for specifying state-dependent behavior.
-    
 - Entity-relationship diagrams for representing information structures.
-    
 
 These diagrams provide additional context, but they do not automatically replace detailed textual requirements.
 
@@ -400,7 +385,7 @@ Traceability is generally bidirectional.
 
 ### 7.1. Traceability chain
 
-```
+```mermaid
 flowchart TD
     A["Business Objective"]
     B["Stakeholder Requirement"]
@@ -443,17 +428,11 @@ A **requirements baseline** is an approved reference set of requirements establi
 A typical procedure involves:
 
 1. Recording the proposed change and its origin.
-    
 2. Evaluating its justification and impact.
-    
 3. Examining affected requirements, architecture, implementation, and tests.
-    
 4. Obtaining the appropriate approval or rejection decision.
-    
 5. Updating the requirements documentation and traceability records.
-    
 6. Communicating the revised baseline to affected stakeholders.
-    
 
 A revision history should identify the document version, modification date, responsible person, and nature of the change.
 
