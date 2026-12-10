@@ -236,20 +236,20 @@ The naming convention is project-specific. Its main purpose is to guarantee uniq
 
 In addition to its identifier and textual statement, a requirement can be accompanied by metadata describing its origin, justification, priority, verification conditions, and current status.
 
-|Field|Purpose|
-|---|---|
-|ID|Unique requirement identification.|
-|Title|Short description of the requirement.|
-|Statement|Formal expression of the required behavior or condition.|
-|Type|Functional, non-functional, interface, security, performance, or other category.|
-|Source|Stakeholder, document, regulation, or parent requirement from which it originated.|
-|Rationale|Explanation of why the requirement exists.|
-|Priority|Relative importance for development and release planning.|
-|Dependencies|Other requirements or conditions affecting its implementation.|
-|Verification method|Method used to determine whether the requirement is satisfied.|
-|Acceptance criteria|Conditions that must be demonstrated for successful acceptance.|
-|Status|Current state, such as proposed, approved, implemented, verified, or rejected.|
-|Version|Revision information and modification history.|
+| Field               | Purpose                                                                            |
+| ------------------- | ---------------------------------------------------------------------------------- |
+| ID                  | Unique requirement identification.                                                 |
+| Title               | Short description of the requirement.                                              |
+| Statement           | Formal expression of the required behavior or condition.                           |
+| Type                | Functional, non-functional, interface, security, performance, or other category.   |
+| Source              | Stakeholder, document, regulation, or parent requirement from which it originated. |
+| Rationale           | Explanation of why the requirement exists.                                         |
+| Priority            | Relative importance for development and release planning.                          |
+| Dependencies        | Other requirements or conditions affecting its implementation.                     |
+| Verification method | Method used to determine whether the requirement is satisfied.                     |
+| Acceptance criteria | Conditions that must be demonstrated for successful acceptance.                    |
+| Status              | Current state, such as proposed, approved, implemented, verified, or rejected.     |
+| Version             | Revision information and modification history.                                     |
 
 Not every project stores all these fields directly inside the SRS. Some information may be maintained in a requirements management database or a separate traceability matrix.
 
