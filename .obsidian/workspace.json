@@ -67,10 +67,14 @@
             "id": "4aacf84fbed506b6",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Especificación de Requisitos"
             }
           }
         ],
@@ -244,12 +248,13 @@
   },
   "active": "4aacf84fbed506b6",
   "lastOpenFiles": [
+    "Software Engineer/Plan de Estudio/Stage 2/Topic 11. INTRODUCTION TO REQUIREMENTS ENGINEERING. Requirements documentation, specification, and management.md",
+    "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.md",
+    "Software Engineer/Plan de Estudio/Stage 2/Topic 12. USER STORIES, USE CASES, AND ACCEPTANCE CRITERIA.md",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 16. BUSINESS PROCESS MODELING (BPMN and Workflows).md",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 15. DOMAIN ANALYSIS.md",
     "Software Engineer/Plan de Estudio/Study Guide.md",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 13 - 14.  REQUIREMENTS VERIFICATION, VALIDATION, TRACEABILITY, AND CHANGE MANAGEMENT.md",
-    "Software Engineer/Plan de Estudio/Stage 2/Topic 12. USER STORIES, USE CASES, AND ACCEPTANCE CRITERIA.md",
-    "Software Engineer/Plan de Estudio/Stage 2/Topic 11. INTRODUCTION TO REQUIREMENTS ENGINEERING. Requirements documentation, specification, and management.md",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 10. REQUIREMENTS ANALYSIS, PRIORITIZATION, AND NEGOTIATION.md",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 8 - 9. REQUIREMENTS ELICITATION AND CLASSIFICATION.md",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 7. INTRODUCTION TO REQUIREMENTS ENGINEERING.md",
