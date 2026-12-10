@@ -152,22 +152,22 @@ ISO/IEC/IEEE 29148:2018, Clause 9.6, establishes more recent normative informati
 
 The following structure combines these perspectives into a practical template:
 
-|Section|Content|
-|---|---|
-|1. Document Control|Title, version, authors, approvers, revision history, and document status.|
-|2. Introduction|Purpose, scope, objectives, intended audience, and document organization.|
-|3. Product Overview|System context, general functions, operating environment, and external relationships.|
-|4. Definitions and Glossary|Technical terminology, abbreviations, and domain-specific concepts.|
-|5. Stakeholders and User Characteristics|User categories, responsibilities, and relevant operational characteristics.|
-|6. Assumptions and Dependencies|Conditions and external factors affecting the requirements.|
-|7. Functional Requirements|Detailed system capabilities and expected behavior.|
-|8. Non-Functional Requirements|Performance, security, reliability, usability, maintainability, and other quality requirements.|
-|9. Interface Requirements|External interfaces, hardware, software, communications, and user interfaces.|
-|10. Data Requirements|Data entities, formats, relationships, integrity, retention, and storage requirements.|
-|11. Constraints and Standards|Technical restrictions, regulatory obligations, and applicable standards.|
-|12. Verification Requirements|Verification methods, acceptance criteria, and qualification provisions.|
-|13. Traceability|Relationships between requirements, their sources, and their corresponding verification activities.|
-|14. Appendices|Supporting models, detailed tables, supplementary specifications, and additional information.|
+| Section                                  | Content                                                                                             |
+| ---------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| 1. Document Control                      | Title, version, authors, approvers, revision history, and document status.                          |
+| 2. Introduction                          | Purpose, scope, objectives, intended audience, and document organization.                           |
+| 3. Product Overview                      | System context, general functions, operating environment, and external relationships.               |
+| 4. Definitions and Glossary              | Technical terminology, abbreviations, and domain-specific concepts.                                 |
+| 5. Stakeholders and User Characteristics | User categories, responsibilities, and relevant operational characteristics.                        |
+| 6. Assumptions and Dependencies          | Conditions and external factors affecting the requirements.                                         |
+| 7. Functional Requirements               | Detailed system capabilities and expected behavior.                                                 |
+| 8. Non-Functional Requirements           | Performance, security, reliability, usability, maintainability, and other quality requirements.     |
+| 9. Interface Requirements                | External interfaces, hardware, software, communications, and user interfaces.                       |
+| 10. Data Requirements                    | Data entities, formats, relationships, integrity, retention, and storage requirements.              |
+| 11. Constraints and Standards            | Technical restrictions, regulatory obligations, and applicable standards.                           |
+| 12. Verification Requirements            | Verification methods, acceptance criteria, and qualification provisions.                            |
+| 13. Traceability                         | Relationships between requirements, their sources, and their corresponding verification activities. |
+| 14. Appendices                           | Supporting models, detailed tables, supplementary specifications, and additional information.       |
 
 This structure is an adapted project template, not a verbatim reproduction of a mandatory ISO table of contents.
 
