@@ -71,20 +71,6 @@ They establish the level of detail required by developers and test engineers and
 |Main purpose|Describe expected services and constraints|Establish precisely what must be implemented and verified|
 |Technical detail|Limited|More extensive|
 
-**Example — University Enrollment System**
-
-User requirement:
-
-> Students must be able to enroll in courses through the university's online platform.
-
-System requirement:
-
-> The enrollment system shall verify that a student's academic record satisfies all prerequisite conditions associated with the selected course before accepting the enrollment request.
-
-The first describes the expected service. The second establishes a specific behavior that can be verified through testing.
-
-**Source:** Sommerville (2016), Chapter 4, §4.1, pp. 105–107, and §4.4, pp. 120–121.
-
 ## 3. Requirements Engineering Documentation Hierarchy
 
 In projects involving complex systems, requirements are frequently organized into multiple related specifications.
@@ -121,8 +107,6 @@ Not every project requires four independent documents. Their information can be 
 
 An important distinction is that the SRS does not describe the entire engineering design. It establishes the software requirements that the design and implementation must satisfy.
 
-**Source:** ISO/IEC/IEEE 29148:2018, Clause 7, p. 50; Clause 9.6, pp. 67–74.
-
 ## 4. Software Requirements Specification (SRS)
 
 ### 4.1. Definition and purpose
@@ -148,8 +132,6 @@ A safety-critical system or outsourced development project generally requires mo
 
 There is no universally mandatory table of contents suitable for every software project. However, Sommerville's Figure 4.17, based on an earlier IEEE requirements-document structure, provides a useful organizational model.
 
-ISO/IEC/IEEE 29148:2018, Clause 9.6, establishes more recent normative information content for an SRS while permitting the project to adapt its organization and section arrangement.
-
 The following structure combines these perspectives into a practical template:
 
 | Section                                  | Content                                                                                             |
@@ -172,9 +154,6 @@ The following structure combines these perspectives into a practical template:
 This structure is an adapted project template, not a verbatim reproduction of a mandatory ISO table of contents.
 
 The original Sommerville structure also includes a system architecture overview and an evolution section to document anticipated changes and assumptions that affect future development.
-
-**Exact source locations:** Sommerville (2016), Figure 4.17, pp. 127–128; ISO/IEC/IEEE 29148:2018, §9.6, pp. 67–74; NASA Software Engineering Handbook, SWE-109, Sections 1 and 3.
-
 ### 4.3. Important sections of an SRS
 
 Several sections deserve particular attention.
@@ -182,32 +161,26 @@ Several sections deserve particular attention.
 **Introduction and Scope**
 
 The document must establish which software product is being specified, its intended purpose, its boundaries, and the objectives it is expected to achieve.
-
 Scope is especially important because it distinguishes functionality included in the proposed solution from functionality outside the project's responsibility.
 
 **Product Overview**
 
 Describes the software's context, principal functions, interfaces, users, and operational environment.
-
 It provides the information necessary to understand the system before examining individual requirements.
 
 **Functional and Quality Requirements**
 
 This is the central technical content of the specification. Each requirement must be individually identifiable and sufficiently precise to support design and verification.
-
 Requirements should be organized into logical groups, such as authentication, registration, data management, performance, security, and availability.
 
 **Interface and Data Requirements**
 
 Define interactions with external systems, hardware, users, communication services, and data stores.
-
 An interface requirement may establish the information exchanged, its format, valid ranges, timing, and communication conditions.
 
 **Verification and Traceability**
 
 Identify how requirements will be demonstrated, tested, inspected, or analyzed, and establish their relationships with higher-level needs and downstream engineering artifacts.
-
-**Source:** ISO/IEC/IEEE 29148:2018, §9.6.2–§9.6.20, pp. 67–74; NASA SWE-109, _Software Requirements Specification_, §§1 and 3.
 
 ## 5. Documenting Individual Requirements
 
