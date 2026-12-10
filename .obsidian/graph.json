@@ -8,10 +8,10 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "",
+      "query": "path:\"Software Engineer/Plan de Estudio\"  ",
       "color": {
         "a": 1,
-        "rgb": 14701138
+        "rgb": 3047382
       }
     }
   ],
@@ -25,6 +25,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 1.000000000000006,
-  "close": false
+  "scale": 1.0000000000000098,
+  "close": true
 }
