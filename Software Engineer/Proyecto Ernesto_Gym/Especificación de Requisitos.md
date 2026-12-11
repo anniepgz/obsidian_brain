@@ -369,7 +369,7 @@ El sistema permitirá:
 
 **CR-12.** La modificación de la fecha de pago de un cliente afectará exclusivamente a los vencimientos futuros.
 
-**CR-13.** Los períodos de membresía anteriores y los períodos ya pagados no deberán modificarse como consecuencia de un cambio en la fecha de pago automáticamente, pero si manualmente si así lo quiere el administrador
+**CR-13.** Los períodos de membresía anteriores y los períodos ya pagados no deberán modificarse como consecuencia de un cambio en la fecha de pago automáticamente, pero si manualmente si así lo quiere el usuario autorizado.
 
 **CR-14.** El estado Atrasado se determinará cuando los pagos registrados no cubran los períodos de membresía correspondientes.
 
@@ -417,13 +417,15 @@ El sistema permitirá:
 
 **CR-33.** Los pagos salariales serán registrados por un usuario administrativo autorizado. La autorización concreta dependerá de los privilegios que se definan para los roles del sistema.
 
+**CR-34.** Cuando un cliente cambia de entrenador, sus pagos futuros pasan a atribuirse al nuevo entrenador.
+
 ## 3.6 Reglas de acceso
 
-**CR-34.** Los clientes y entrenadores no tendrán acceso directo al programa.
+**CR-35.** Los clientes y entrenadores no tendrán acceso directo al programa.
 
-**CR-35.** Únicamente los usuarios administrativos autorizados podrán acceder al sistema.
+**CR-36.** Únicamente los usuarios administrativos autorizados podrán acceder al sistema.
 
-**CR-36.** Los roles contemplados inicialmente para los usuarios del programa serán Master y Secretario.
+**CR-37.** Los roles contemplados inicialmente para los usuarios del programa serán Master y Secretario.
 
 ---
 
