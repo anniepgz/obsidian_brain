@@ -155,11 +155,8 @@ El sistema permitirá:
 **RF-037.** El sistema deberá contemplar las siguientes sesiones:
 
 - Mañana.
-    
 - Tarde.
-    
 - Ambas sesiones.
-    
 
 **RF-038.** Cuando un cliente registre más de una asistencia en una misma fecha, el sistema deberá modificar el registro de asistencia correspondiente en lugar de crear registros independientes para ese mismo día.
 
@@ -182,17 +179,11 @@ El sistema permitirá:
 **RF-046.** El sistema deberá permitir registrar entrenadores con los siguientes atributos:
 
 - Nombre y apellidos.
-    
 - Fotografía de perfil.
-    
 - CI.
-    
 - Sexo.
-    
 - Horario de trabajo.
-    
 - Clientes asignados.
-    
 
 **RF-047.** El sistema deberá permitir consultar los clientes asignados a cada entrenador, diferenciándolos entre Personalizados y Asistidos.
 
@@ -221,11 +212,8 @@ El sistema permitirá:
 **RF-057.** El sistema deberá permitir registrar pasadías con los siguientes atributos:
 
 - Nombre y apellidos.
-    
 - CI.
-    
 - Información del pago.
-    
 
 **RF-058.** El sistema deberá registrar el pago correspondiente a cada pasadía.
 
@@ -280,11 +268,8 @@ El sistema permitirá:
 **RF-079.** El sistema deberá permitir configurar independientemente las cuotas de las siguientes modalidades:
 
 - Personalizado.
-    
 - Asistido.
-    
 - Sin entrenador.
-    
 
 **RF-080.** El sistema deberá determinar la cuota aplicable según la modalidad de entrenamiento del cliente, sin establecer cuotas individuales para cada cliente.
 
