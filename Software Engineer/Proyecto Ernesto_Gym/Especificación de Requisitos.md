@@ -369,7 +369,7 @@ El sistema permitirá:
 
 **CR-12.** La modificación de la fecha de pago de un cliente afectará exclusivamente a los vencimientos futuros.
 
-**CR-13.** Los períodos de membresía anteriores y los períodos ya pagados no deberán modificarse como consecuencia de un cambio en la fecha de pago.
+**CR-13.** Los períodos de membresía anteriores y los períodos ya pagados no deberán modificarse como consecuencia de un cambio en la fecha de pago automáticamente, pero si manualmente si así lo quiere el administrador
 
 **CR-14.** El estado Atrasado se determinará cuando los pagos registrados no cubran los períodos de membresía correspondientes.
 
