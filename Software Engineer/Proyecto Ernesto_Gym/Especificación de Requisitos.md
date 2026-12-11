@@ -365,7 +365,7 @@ El sistema permitirá:
 
 **CR-10.** Las cuotas de Personalizado, Asistido y Sin entrenador deberán configurarse de manera independiente.
 
-**CR-11.** Los cambios realizados en las cuotas configuradas no modificarán las membresías que ya hayan sido pagadas. Las nuevas cuotas se aplicarán a los pagos correspondientes a nuevas membresías.
+**CR-11.** Los cambios realizados en las cuotas configuradas no modificarán las membresías que ya hayan sido pagadas. Las nuevas cuotas se aplicarán a los pagos correspondientes a nuevas membresías. La nueva tarifa se aplica únicamente a los pagos correspondientes a nuevas membresías.
 
 **CR-12.** La modificación de la fecha de pago de un cliente afectará exclusivamente a los vencimientos futuros.
 
@@ -375,7 +375,7 @@ El sistema permitirá:
 
 **CR-15.** El estado Cercano al vencimiento dependerá del período de anticipación configurado, cuyo valor predeterminado será de 5 días.
 
-**CR-16.** El período de tolerancia para pasar a Inactivo será configurable y tendrá un valor predeterminado de 6 meses.
+**CR-16.** El período de tolerancia para pasar a Inactivo será configurable y tendrá un valor predeterminado de 3 meses.
 
 **CR-17.** El estado de membresía Activo/Inactivo podrá modificarse manualmente.
 
