@@ -13,6 +13,13 @@
         "a": 1,
         "rgb": 3047382
       }
+    },
+    {
+      "query": "",
+      "color": {
+        "a": 1,
+        "rgb": 14725458
+      }
     }
   ],
   "collapse-display": true,
@@ -25,6 +32,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.3628873693012156,
-  "close": true
+  "scale": 1.401982897776117,
+  "close": false
 }

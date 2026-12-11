@@ -413,6 +413,8 @@ El sistema permitirá:
 
 **CR-31.** La remuneración correspondiente a los clientes Asistidos podrá configurarse en cero.
 
+**CR-31.1.** El salario básico general será establecido manualmente mediante la configuración del sistema. El sistema no calculará automáticamente su importe
+
 **CR-32.** Cuando el salario del entrenador se distribuya entre varias monedas, se utilizará el porcentaje configurado para cada moneda para determinar la proporción correspondiente.
 
 **CR-33.** Los pagos salariales serán registrados por un usuario administrativo autorizado. La autorización concreta dependerá de los privilegios que se definan para los roles del sistema.
@@ -470,56 +472,22 @@ Los siguientes identificadores se mantienen reservados para los requisitos no fu
 
 Los siguientes aspectos requieren decisiones adicionales antes de considerar completa la especificación.
 
-## 5.1 Gestión de clientes y pagos
-
-- Determinar si, al cambiar de entrenador, también deben reasignarse al nuevo entrenador los pagos realizados antes del cambio o solamente los pagos posteriores.
-    
-- Definir cómo se gestionará un cambio de modalidad de entrenamiento cuando el cliente ya tenga períodos de membresía pagados.
-    
-- Precisar si un cambio de fecha de pago debe modificar también la planificación de los períodos futuros que ya fueron abonados por adelantado.
-    
-
-## 5.2 Asistencia y estadísticas
-
-- Determinar cómo se contabilizará la duración de un entrenamiento cuando el cliente tenga marcada la opción Ambas sesiones.
-    
-- Confirmar si ambas sesiones representan dos unidades de duración media o si el registro diario debe contabilizarse de otra manera.
-    
-
 ## 5.3 Remuneración de entrenadores
 
 - Definir el período al que corresponde el salario básico general configurado manualmente.
-    
 - Definir si los porcentajes de distribución entre monedas deben sumar obligatoriamente el 100 %.
-    
 - Precisar la fórmula de cálculo de los descuentos salariales porcentuales por inasistencia.
-    
 - Definir cómo se calculará el salario acumulado de cada entrenador.
-    
 - Determinar qué información deberá conservarse en el historial de pagos salariales.
-    
 - Precisar cómo se liquidará el salario cuando los pagos de los clientes estén registrados en monedas diferentes y se utilicen porcentajes de remuneración.
-    
 - Definir si el cálculo de los porcentajes salariales se realiza individualmente por cada pago o mediante una acumulación por período de liquidación.
-    
 
 ## 5.4 Usuarios y roles
 
 - Definir los privilegios específicos del rol Master.
-    
 - Definir los privilegios específicos del rol Secretario.
-    
 - Determinar qué operaciones administrativas estarán restringidas a cada rol.
-    
 - Precisar si el concepto de Administrador corresponde a un rol independiente o a una denominación funcional del usuario Master.
-    
-
-## 5.5 Requisitos no funcionales
-
-- Definir los requisitos de seguridad, rendimiento, disponibilidad, compatibilidad y mantenimiento.
-    
-- Establecer criterios medibles que permitan verificar cada requisito no funcional antes de la aceptación del sistema.
-    
 
 ---
 
@@ -530,15 +498,10 @@ Las modificaciones posteriores de esta especificación deberán conservar la tra
 Cada cambio deberá identificar:
 
 - Descripción de la modificación.
-    
 - Requisito o regla de negocio afectada.
-    
 - Motivo del cambio.
-    
 - Impacto sobre otros requisitos.
-    
 - Estado de la decisión: pendiente, aceptada o rechazada.
-    
 
 Los identificadores RF, CR y RNF-P deberán ser únicos dentro de sus respectivas categorías. Cuando un requisito existente cambie sustancialmente de significado, deberá evaluarse la necesidad de asignarle un identificador nuevo.
 
