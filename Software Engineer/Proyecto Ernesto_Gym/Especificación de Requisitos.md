@@ -308,22 +308,16 @@ El sistema permitirá:
 **RF-096.** El sistema deberá permitir configurar la moneda de remuneración de los entrenadores mediante las siguientes modalidades:
 
 - Utilizar la moneda o modalidad de pago de cada cliente.
-    
 - Utilizar una moneda fija.
-    
 - Utilizar varias monedas fijas.
-    
 
 **RF-097.** Cuando se utilicen varias monedas fijas para remunerar a un entrenador, el sistema deberá permitir asignar un porcentaje del salario total a cada moneda.
 
 **RF-098.** El sistema deberá permitir configurar descuentos salariales por inasistencia mediante las siguientes opciones:
 
 - Aplicar un porcentaje del salario por cada día no trabajado.
-    
 - Aplicar un importe fijo por cada día no trabajado.
-    
 - No aplicar descuentos por inasistencia.
-    
 
 **RF-099.** El sistema deberá permitir registrar los pagos salariales realizados a los entrenadores.
 
