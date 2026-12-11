@@ -431,36 +431,36 @@ El sistema permitirá:
 
 Los siguientes identificadores se mantienen reservados para los requisitos no funcionales. Todavía no se han establecido criterios verificables ni valores concretos para ellos, por lo que no deben considerarse requisitos aprobados.
 
-|Identificador|Aspecto pendiente|
-|---|---|
-|RNF-P01|Seguridad general del sistema.|
-|RNF-P02|Autenticación de usuarios.|
-|RNF-P03|Política de contraseñas y gestión de credenciales.|
-|RNF-P04|Autorización y control de privilegios.|
-|RNF-P05|Protección de los datos almacenados.|
-|RNF-P06|Integridad y consistencia de la información.|
-|RNF-P07|Rendimiento de las operaciones.|
-|RNF-P08|Tiempo de respuesta de las consultas.|
-|RNF-P09|Capacidad de almacenamiento.|
-|RNF-P10|Número máximo de usuarios simultáneos.|
-|RNF-P11|Disponibilidad del sistema.|
-|RNF-P12|Fiabilidad y recuperación ante errores.|
-|RNF-P13|Copias de seguridad.|
-|RNF-P14|Recuperación de datos ante fallos.|
-|RNF-P15|Usabilidad e interfaz de usuario.|
-|RNF-P16|Accesibilidad.|
-|RNF-P17|Compatibilidad con sistemas operativos.|
-|RNF-P18|Compatibilidad con dispositivos y resoluciones.|
-|RNF-P19|Requisitos de instalación y despliegue.|
-|RNF-P20|Dependencia de conexión a Internet o red local.|
-|RNF-P21|Mantenibilidad del software.|
-|RNF-P22|Modularidad y extensibilidad.|
-|RNF-P23|Registro de operaciones y eventos del sistema.|
-|RNF-P24|Auditoría de modificaciones y operaciones administrativas.|
-|RNF-P25|Privacidad y tratamiento de datos personales.|
-|RNF-P26|Retención y eliminación de información.|
-|RNF-P27|Portabilidad y migración de datos.|
-|RNF-P28|Actualización y evolución del sistema.|
+| Identificador | Aspecto pendiente                                          |
+| ------------- | ---------------------------------------------------------- |
+| RNF-P01       | Seguridad general del sistema.                             |
+| RNF-P02       | Autenticación de usuarios.                                 |
+| RNF-P03       | Política de contraseñas y gestión de credenciales.         |
+| RNF-P04       | Autorización y control de privilegios.                     |
+| RNF-P05       | Protección de los datos almacenados.                       |
+| RNF-P06       | Integridad y consistencia de la información.               |
+| RNF-P07       | Rendimiento de las operaciones.                            |
+| RNF-P08       | Tiempo de respuesta de las consultas.                      |
+| RNF-P09       | Capacidad de almacenamiento.                               |
+| RNF-P10       | Número máximo de usuarios simultáneos.                     |
+| RNF-P11       | Disponibilidad del sistema.                                |
+| RNF-P12       | Fiabilidad y recuperación ante errores.                    |
+| RNF-P13       | Copias de seguridad.                                       |
+| RNF-P14       | Recuperación de datos ante fallos.                         |
+| RNF-P15       | Usabilidad e interfaz de usuario.                          |
+| RNF-P16       | Accesibilidad.                                             |
+| RNF-P17       | Compatibilidad con sistemas operativos.                    |
+| RNF-P18       | Compatibilidad con dispositivos y resoluciones.            |
+| RNF-P19       | Requisitos de instalación y despliegue.                    |
+| RNF-P20       | Dependencia de conexión a Internet o red local.            |
+| RNF-P21       | Mantenibilidad del software.                               |
+| RNF-P22       | Modularidad y extensibilidad.                              |
+| RNF-P23       | Registro de operaciones y eventos del sistema.             |
+| RNF-P24       | Auditoría de modificaciones y operaciones administrativas. |
+| RNF-P25       | Privacidad y tratamiento de datos personales.              |
+| RNF-P26       | Retención y eliminación de información.                    |
+| RNF-P27       | Portabilidad y migración de datos.                         |
+| RNF-P28       | Actualización y evolución del sistema.                     |
 
 ---
 
