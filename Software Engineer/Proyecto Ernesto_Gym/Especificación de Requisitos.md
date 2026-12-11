@@ -1,4 +1,4 @@
-# SRS — Sistema de gestión de clientes de gimnasio
+# SRS — Sistema de gestión de clientes del gimnasio
 
 **Versión:** 1.1  
 **Estado:** Borrador en desarrollo  
@@ -51,7 +51,7 @@ El sistema permitirá:
 | Pasadía              | Persona que paga por una visita individual al gimnasio y no mantiene una membresía mensual.        |
 | Pago adelantado      | Pago que cubre uno o varios períodos futuros de membresía.                                         |
 | Fecha de vencimiento | Fecha en la que finaliza el período de membresía cubierto y corresponde realizar un nuevo pago.    |
-| Atrasado             | Intervalo utilizado para calcular y liquidar la remuneración de los entrenadores.                  |
+| Liquidación          | Intervalo utilizado para calcular y liquidar la remuneración de los entrenadores.                  |
 
 ---
 

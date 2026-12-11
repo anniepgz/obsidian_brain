@@ -11,14 +11,14 @@
       "query": "path:\"Software Engineer/Plan de Estudio\"  ",
       "color": {
         "a": 1,
-        "rgb": 3047382
+        "rgb": 4486827
       }
     },
     {
-      "query": "",
+      "query": "path:\"Software Engineer/Proyecto Ernesto_Gym\"  ",
       "color": {
         "a": 1,
-        "rgb": 14725458
+        "rgb": 6281402
       }
     }
   ],
@@ -32,6 +32,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 1.401982897776117,
-  "close": false
+  "scale": 0.7132754626224527,
+  "close": true
 }

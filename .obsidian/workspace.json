@@ -53,10 +53,14 @@
             "id": "4aacf84fbed506b6",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Especificación de Requisitos"
             }
           }
         ],
