@@ -46,8 +46,6 @@ Source code alone is not always an effective medium for communicating architectu
 
 UML addresses this problem through visual abstraction.
 
-The OMG identifies four principal purposes for UML.
-
 ### 2.1. Specification
 
 Specification involves describing the characteristics, structure, and behavior expected from a system through precisely defined models.
