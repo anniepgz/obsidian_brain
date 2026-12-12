@@ -206,8 +206,6 @@ These perspectives are complementary. A structural model does not adequately exp
 
 A reliable system description generally requires multiple representations.
 
-_Source: Sommerville (2016), Chapter 5, §5, pp. 139–140._
-
 ## 5. Fundamental Architecture of the UML Language
 
 A particularly important aspect of UML is that it is not simply a collection of drawings. It is a formally defined language containing concepts, rules, and representations.
