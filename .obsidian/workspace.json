@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Software Engineer/Plan de Estudio/Stage 3/Untitled.md",
+                "file": "Software Engineer/Plan de Estudio/Stage 3/Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML)"
             }
           }
         ],
@@ -246,11 +246,11 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "c4ccc65ac5974414",
+  "active": "09ef044b9a7c8fdc",
   "lastOpenFiles": [
-    "Software Engineer/Plan de Estudio/Stage 3/Untitled.md",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 20. CLASS DIAGRAMS..md",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 19. USE CASE DIAGRAMS. Actors, Relationships, Generalization, Include, and Extend.md",
     "Software Engineer/Plan de Estudio/Study Guide.md",
-    "Software Engineer/Plan de Estudio/Stage 3/Topic19. USE CASE DIAGRAMS. Actors, Relationships, Generalization, Include, and Extend.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 18. CLASSIFICATION AND SELECTION OF UML DIAGRAMSTOPIC.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML).md",
     "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.md",
