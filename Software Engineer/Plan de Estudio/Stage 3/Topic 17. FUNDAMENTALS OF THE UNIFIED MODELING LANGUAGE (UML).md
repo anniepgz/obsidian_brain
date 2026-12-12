@@ -633,15 +633,15 @@ They answer questions such as:
 
 The seven behavioral diagrams are:
 
-|Diagram|Purpose|
-|---|---|
-|Use Case Diagram|Represents actors and the functionality they expect from a system.|
-|Activity Diagram|Represents workflows, actions, decisions, and parallel execution.|
-|State Machine Diagram|Represents states, events, and transitions throughout an object's lifecycle.|
-|Sequence Diagram|Represents messages exchanged between participants in chronological order.|
-|Communication Diagram|Represents interactions through the structural relationships between participating objects.|
-|Interaction Overview Diagram|Provides an overview of interactions and their control flow.|
-|Timing Diagram|Represents changes in states or values in relation to time.|
+| Diagram                      | Purpose                                                                                     |
+| ---------------------------- | ------------------------------------------------------------------------------------------- |
+| Use Case Diagram             | Represents actors and the functionality they expect from a system.                          |
+| Activity Diagram             | Represents workflows, actions, decisions, and parallel execution.                           |
+| State Machine Diagram        | Represents states, events, and transitions throughout an object's lifecycle.                |
+| Sequence Diagram             | Represents messages exchanged between participants in chronological order.                  |
+| Communication Diagram        | Represents interactions through the structural relationships between participating objects. |
+| Interaction Overview Diagram | Provides an overview of interactions and their control flow.                                |
+| Timing Diagram               | Represents changes in states or values in relation to time.                                 |
 
 The final four are interaction diagrams, which constitute a specialized group within behavioral modeling.
 
