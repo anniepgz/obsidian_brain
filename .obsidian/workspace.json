@@ -63,8 +63,7 @@
               "title": "Especificación de Requisitos"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -232,12 +231,12 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "c16e6c7056684c3c",
+  "active": "0e6e9cdfbcd1e126",
   "lastOpenFiles": [
-    "Software Engineer/Plan de Estudio/Stage 2/Topic 13 - 14.  REQUIREMENTS VERIFICATION, VALIDATION, TRACEABILITY, AND CHANGE MANAGEMENT.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 18. CLASSIFICATION AND SELECTION OF UML DIAGRAMSTOPIC 18. CLASSIFICATION AND SELECTION OF UML DIAGRAMS.md",
-    "Software Engineer/Plan de Estudio/Study Guide.md",
     "Software Engineer/Plan de Estudio/Stage 3/Stage 3.md",
+    "Software Engineer/Plan de Estudio/Stage 2/Topic 13 - 14.  REQUIREMENTS VERIFICATION, VALIDATION, TRACEABILITY, AND CHANGE MANAGEMENT.md",
+    "Software Engineer/Plan de Estudio/Study Guide.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML).md",
     "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.md",
     "Software Engineer/Plan de Estudio/Stage 3",
