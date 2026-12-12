@@ -766,12 +766,12 @@ Unlike the class diagram, this representation emphasizes chronological communica
 
 The two diagrams describe the same system but answer different engineering questions.
 
-|Class diagram|Sequence diagram|
-|---|---|
-|Describes system structure.|Describes system interaction.|
-|Represents classifiers and relationships.|Represents participants and messages.|
-|Focuses on static organization.|Focuses on chronological behavior.|
-|Helps establish structural design.|Helps analyze interaction logic.|
+| Class diagram                             | Sequence diagram                      |
+| ----------------------------------------- | ------------------------------------- |
+| Describes system structure.               | Describes system interaction.         |
+| Represents classifiers and relationships. | Represents participants and messages. |
+| Focuses on static organization.           | Focuses on chronological behavior.    |
+| Helps establish structural design.        | Helps analyze interaction logic.      |
 
 A complete UML model may contain both representations, alongside other diagrams required to document the system.
 
