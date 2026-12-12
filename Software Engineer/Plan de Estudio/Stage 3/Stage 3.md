@@ -5,6 +5,6 @@
 - [[Topic 20. CLASS DIAGRAMS.]]
 - [[Topic 21. RELATIONSHIPS BETWEEN CLASSES]]
 - [[Topic 22. MULTIPLICITY,  NAVIGABILITY, ROLES, ANDN CONSTRAINS IN CLASS DIAGRAMS]]
-- [[Topic 23. Abstract Classes, Interfaces, Enumerations, and Association Classes]]
+- [[Topic 23. ABSTRACT CLASSES, INTERFACES, ENUMERATIONS, AND ASSOCIATION CLASSES]]
 
 %% End Waypoint %%
