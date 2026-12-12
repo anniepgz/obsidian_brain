@@ -385,14 +385,14 @@ UML relationships describe how model elements are connected and how they depend 
 
 The following relationships are essential to recognize before studying class diagrams in detail.
 
-|Relationship|Meaning|General notation|
-|---|---|---|
-|Association|Structural relationship between classifiers.|Solid line.|
-|Dependency|One element relies on another element.|Dashed arrow.|
-|Generalization|Specialized classifier inherits characteristics from a more general classifier.|Solid line with hollow triangle.|
-|Realization|One element implements or fulfills a specification established by another.|Dashed line with hollow triangle.|
-|Aggregation|Represents a whole-part relationship with shared or independent part existence.|Solid line with hollow diamond.|
-|Composition|Represents a strong whole-part relationship with ownership and lifecycle dependence.|Solid line with filled diamond.|
+| Relationship   | Meaning                                                                              | General notation                  |
+| -------------- | ------------------------------------------------------------------------------------ | --------------------------------- |
+| Association    | Structural relationship between classifiers.                                         | Solid line.                       |
+| Dependency     | One element relies on another element.                                               | Dashed arrow.                     |
+| Generalization | Specialized classifier inherits characteristics from a more general classifier.      | Solid line with hollow triangle.  |
+| Realization    | One element implements or fulfills a specification established by another.           | Dashed line with hollow triangle. |
+| Aggregation    | Represents a whole-part relationship with shared or independent part existence.      | Solid line with hollow diamond.   |
+| Composition    | Represents a strong whole-part relationship with ownership and lifecycle dependence. | Solid line with filled diamond.   |
 
 These relationships will be studied in greater depth in Topics 20 and 21.
 
