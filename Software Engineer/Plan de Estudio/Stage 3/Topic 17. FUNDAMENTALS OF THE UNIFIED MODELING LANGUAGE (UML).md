@@ -311,13 +311,13 @@ It defines properties that instances can possess and, where applicable, behavior
 
 Examples include:
 
-|Classifier|Meaning|
-|---|---|
-|Class|Describes objects with common attributes and operations.|
-|Interface|Defines a contract of available operations or services.|
-|Component|Represents a modular software unit with defined interfaces and dependencies.|
-|Node|Represents a computational resource in a deployment environment.|
-|Data Type|Defines a domain of values and associated characteristics.|
+| Classifier | Meaning                                                                      |
+| ---------- | ---------------------------------------------------------------------------- |
+| Class      | Describes objects with common attributes and operations.                     |
+| Interface  | Defines a contract of available operations or services.                      |
+| Component  | Represents a modular software unit with defined interfaces and dependencies. |
+| Node       | Represents a computational resource in a deployment environment.             |
+| Data Type  | Defines a domain of values and associated characteristics.                   |
 
 A `Student` class, for example, describes the structure and behavior that individual student objects can possess.
 
