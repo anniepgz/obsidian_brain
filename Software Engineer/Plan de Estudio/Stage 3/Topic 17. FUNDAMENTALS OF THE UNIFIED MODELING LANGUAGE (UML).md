@@ -491,14 +491,14 @@ The notation provides a language-independent description of the classifier's int
 
 Multiplicity specifies how many instances can participate in a relationship or how many values a property can contain.
 
-|Notation|Interpretation|
-|---|---|
-|`1`|Exactly one.|
-|`0..1`|Zero or one.|
-|`*`|Zero or more.|
-|`0..*`|Zero or more.|
-|`1..*`|One or more.|
-|`2..5`|Between two and five.|
+| Notation | Interpretation        |
+| -------- | --------------------- |
+| `1`      | Exactly one.          |
+| `0..1`   | Zero or one.          |
+| `*`      | Zero or more.         |
+| `0..*`   | Zero or more.         |
+| `1..*`   | One or more.          |
+| `2..5`   | Between two and five. |
 
 For example, in a university enrollment system, one student may have zero or more enrollment records.
 
