@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Software Engineer/Plan de Estudio/Study Guide.md",
+                "file": "Software Engineer/Plan de Estudio/Stage 3/Topic 18. CLASSIFICATION AND SELECTION OF UML DIAGRAMSTOPIC 18. CLASSIFICATION AND SELECTION OF UML DIAGRAMS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Study Guide"
+              "title": "Topic 18. CLASSIFICATION AND SELECTION OF UML DIAGRAMSTOPIC 18. CLASSIFICATION AND SELECTION OF UML DIAGRAMS"
             }
           },
           {
@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Software Engineer/Plan de Estudio/Stage 3/Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML).md",
+                "file": "Software Engineer/Plan de Estudio/Stage 3/Stage 3.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML)"
+              "title": "Stage 3"
             }
           },
           {
@@ -64,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -232,13 +232,14 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "0345c4d7d3d43e79",
+  "active": "c16e6c7056684c3c",
   "lastOpenFiles": [
-    "Software Engineer/Plan de Estudio/Study Guide.md",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 13 - 14.  REQUIREMENTS VERIFICATION, VALIDATION, TRACEABILITY, AND CHANGE MANAGEMENT.md",
-    "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.md",
-    "Software Engineer/Plan de Estudio/Stage 3/Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML).md",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 18. CLASSIFICATION AND SELECTION OF UML DIAGRAMSTOPIC 18. CLASSIFICATION AND SELECTION OF UML DIAGRAMS.md",
+    "Software Engineer/Plan de Estudio/Study Guide.md",
     "Software Engineer/Plan de Estudio/Stage 3/Stage 3.md",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML).md",
+    "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.md",
     "Software Engineer/Plan de Estudio/Stage 3",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 11. INTRODUCTION TO REQUIREMENTS ENGINEERING. Requirements documentation, specification, and management.md",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 12. USER STORIES, USE CASES, AND ACCEPTANCE CRITERIA.md",
