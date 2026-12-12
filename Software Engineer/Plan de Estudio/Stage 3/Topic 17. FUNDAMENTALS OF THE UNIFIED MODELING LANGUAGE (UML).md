@@ -394,7 +394,7 @@ The following relationships are essential to recognize before studying class dia
 | Aggregation    | Represents a whole-part relationship with shared or independent part existence.      | Solid line with hollow diamond.   |
 | Composition    | Represents a strong whole-part relationship with ownership and lifecycle dependence. | Solid line with filled diamond.   |
 
-These relationships will be studied in greater depth in [[Topic 20. CLASS DIAGRAMS.|Topics 20]] and 21.
+These relationships will be studied in greater depth in [[Topic 20. CLASS DIAGRAMS.|Topics 20]] and [[Topic 21. RELATIONSHIPS BETWEEN CLASSES|21]].
 
 For now, the essential principle is that UML relationship symbols possess specific meanings. Replacing one connector with another changes the statement made by the model.
 

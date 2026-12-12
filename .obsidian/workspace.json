@@ -36,31 +36,17 @@
             }
           },
           {
-            "id": "4aacf84fbed506b6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Software Engineer/Plan de Estudio/Stage 3/Topic 20. CLASS DIAGRAMS..md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Topic 20. CLASS DIAGRAMS."
-            }
-          },
-          {
             "id": "7c4b26aa66fbff8d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Software Engineer/Plan de Estudio/Study Guide.md",
+                "file": "Software Engineer/Plan de Estudio/Stage 3/Topic 21. RELATIONSHIPS BETWEEN CLASSES.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Study Guide"
+              "title": "Topic 21. RELATIONSHIPS BETWEEN CLASSES"
             }
           },
           {
@@ -78,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -248,10 +234,11 @@
   },
   "active": "7c4b26aa66fbff8d",
   "lastOpenFiles": [
-    "Software Engineer/Plan de Estudio/Stage 3/Topic 20. CLASS DIAGRAMS..md",
-    "Software Engineer/Plan de Estudio/Stage 3/Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML).md",
-    "Software Engineer/Plan de Estudio/Stage 3/Topic 19. USE CASE DIAGRAMS. Actors, Relationships, Generalization, Include, and Extend.md",
     "Software Engineer/Plan de Estudio/Study Guide.md",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 21. RELATIONSHIPS BETWEEN CLASSES.md",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML).md",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 20. CLASS DIAGRAMS..md",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 19. USE CASE DIAGRAMS. Actors, Relationships, Generalization, Include, and Extend.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 18. CLASSIFICATION AND SELECTION OF UML DIAGRAMSTOPIC.md",
     "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.md",
     "Software Engineer/Plan de Estudio/Stage 3/Stage 3.md",
@@ -275,7 +262,6 @@
     "Software Engineer/Plan de Estudio/Stage 1/Topic 4. SOFTWARE DEVELOPMENT LIFE CYCLE (SDLC).md",
     "Software Engineer/Plan de Estudio/Stage 1/Topic 5. SOFTWARE DEVELOPMENT MODELS AND METHODOLOGIES.md",
     "Software Engineer/Plan de Estudio/Stage 1/Topic 3. NATURE OF SOFTWARE.md",
-    "Software Engineer/Plan de Estudio/Stage 1/Topic 2. SOFTWARE ENGINEERING, COMPUTER SCIENCE, INFORMATICS AND PROGRAMMING.md",
     "topic2_relationships.png",
     "mermaid-diagram (2).png",
     "mermaid-diagram (1).png",

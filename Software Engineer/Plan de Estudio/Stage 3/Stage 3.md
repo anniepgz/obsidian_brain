@@ -3,5 +3,6 @@
 - [[Topic 18. CLASSIFICATION AND SELECTION OF UML DIAGRAMSTOPIC]]
 - [[Topic 19. USE CASE DIAGRAMS. Actors, Relationships, Generalization, Include, and Extend]]
 - [[Topic 20. CLASS DIAGRAMS.]]
+- [[Topic 21. RELATIONSHIPS BETWEEN CLASSES]]
 
 %% End Waypoint %%
