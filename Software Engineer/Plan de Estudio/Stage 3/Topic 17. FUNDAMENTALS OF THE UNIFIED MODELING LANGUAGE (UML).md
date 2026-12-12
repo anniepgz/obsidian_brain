@@ -299,8 +299,6 @@ The visual symbols alone are insufficient if their meaning is misunderstood.
 
 For example, a hollow triangular arrowhead and a simple arrow may look similar but represent different UML relationships.
 
-**Source:** OMG, UML 2.5.1, §1, p. 1; §6.2, pp. 11–12; §6.3, pp. 12–14.*
-
 ## 6. Fundamental UML Model Elements
 
 The UML specification identifies several fundamental categories of model elements. These provide the conceptual foundation for its structural and behavioral representations.
