@@ -193,14 +193,14 @@ This distinction becomes especially important when a project maintains several d
 
 ### 4.3. Modeling Perspectives
 
-Sommerville identifies four fundamental perspectives through which software systems can be modeled.
+There are four fundamental perspectives through which software systems can be modeled.
 
-|Perspective|What it represents|Typical UML diagrams|
-|---|---|---|
-|External / Context|The system's environment and its boundaries.|Use case diagrams; contextual representations.|
-|Interaction|Communication between the system, external actors, and internal components.|Use case, sequence, and communication diagrams.|
-|Structural|Organization of the system and its components or data.|Class, object, component, and package diagrams.|
-|Behavioral|Dynamic behavior and responses to events.|Activity and state machine diagrams.|
+| Perspective        | What it represents                                                          | Typical UML diagrams                            |
+| ------------------ | --------------------------------------------------------------------------- | ----------------------------------------------- |
+| External / Context | The system's environment and its boundaries.                                | Use case diagrams; contextual representations.  |
+| Interaction        | Communication between the system, external actors, and internal components. | Use case, sequence, and communication diagrams. |
+| Structural         | Organization of the system and its components or data.                      | Class, object, component, and package diagrams. |
+| Behavioral         | Dynamic behavior and responses to events.                                   | Activity and state machine diagrams.            |
 
 These perspectives are complementary. A structural model does not adequately explain how a system behaves during execution, while a behavioral model may not expose the complete architecture underlying that behavior.
 
