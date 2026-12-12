@@ -379,8 +379,6 @@ flowchart TD
 
 The UML specification explains that structural semantics provide the foundation for behavioral semantics because behavior describes how elements of a modeled system interact and change state over time.
 
-**Source:** OMG, UML 2.5.1, §6.3.1–§6.3.2, pp. 12–14.
-
 ## 7. Relationships Between UML Elements
 
 UML relationships describe how model elements are connected and how they depend on one another.
