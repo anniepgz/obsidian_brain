@@ -154,19 +154,7 @@ System modeling is the process of constructing abstract representations of a sys
 
 A system can contain numerous components, relationships, interactions, and operational states. Representing all of these characteristics simultaneously would frequently produce an excessively complex description.
 
-A model therefore selects the information relevant to a particular analytical or engineering purpose.
-
-According to Sommerville (2016), Chapter 5, p. 139, a model is an abstract view of a system that deliberately omits some details to make its relevant characteristics easier to understand.
-
-Consider a university enrollment application.
-
-Its complete implementation may involve hundreds of classes, database tables, services, interfaces, and external integrations.
-
-However, when examining the relationship between students and enrollment records, an engineer does not need to represent the user interface, deployment environment, or authentication mechanism.
-
-The model should contain only the information necessary for that particular analysis.
-
-This is the principle of **abstraction**.
+A model therefore selects the information relevant to a particular analytical or engineering purpose. Is an abstract view of a system that deliberately omits some details to make its relevant characteristics easier to understand.
 
 ### 4.2. Model Versus Diagram
 
