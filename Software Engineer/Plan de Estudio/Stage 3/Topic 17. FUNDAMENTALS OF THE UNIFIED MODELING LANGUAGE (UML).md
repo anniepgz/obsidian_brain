@@ -191,8 +191,6 @@ The model is not equivalent to any individual diagram. Each diagram exposes sele
 
 This distinction becomes especially important when a project maintains several diagrams describing the same elements. Changes in one part of the model may require corresponding updates in other diagrams.
 
-_Source: Sommerville (2016), Chapter 5, pp. 139–140; OMG, UML 2.5.1, §6.3.1, pp. 12–13._
-
 ### 4.3. Modeling Perspectives
 
 Sommerville identifies four fundamental perspectives through which software systems can be modeled.
