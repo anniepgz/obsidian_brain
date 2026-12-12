@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Software Engineer/Plan de Estudio/Stage 3/Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML).md",
-                "mode": "preview",
+                "file": "Software Engineer/Plan de Estudio/Stage 3/Topic 20. CLASS DIAGRAMS..md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML)"
+              "title": "Topic 20. CLASS DIAGRAMS."
             }
           },
           {
@@ -78,7 +78,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -246,13 +246,13 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "09ef044b9a7c8fdc",
+  "active": "7c4b26aa66fbff8d",
   "lastOpenFiles": [
     "Software Engineer/Plan de Estudio/Stage 3/Topic 20. CLASS DIAGRAMS..md",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML).md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 19. USE CASE DIAGRAMS. Actors, Relationships, Generalization, Include, and Extend.md",
     "Software Engineer/Plan de Estudio/Study Guide.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 18. CLASSIFICATION AND SELECTION OF UML DIAGRAMSTOPIC.md",
-    "Software Engineer/Plan de Estudio/Stage 3/Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML).md",
     "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.md",
     "Software Engineer/Plan de Estudio/Stage 3/Stage 3.md",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 15. DOMAIN ANALYSIS.md",
