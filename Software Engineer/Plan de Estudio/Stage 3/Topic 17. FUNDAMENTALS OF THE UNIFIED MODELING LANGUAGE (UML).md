@@ -817,12 +817,12 @@ Since these lessons are being maintained in Obsidian, it is useful to understand
 
 Mermaid supports several diagram syntaxes that resemble or represent subsets of UML modeling, particularly:
 
-|Mermaid syntax|Modeling purpose|
-|---|---|
-|`classDiagram`|Class and structural relationships.|
-|`sequenceDiagram`|Participant interactions and message sequences.|
-|`stateDiagram-v2`|States and transitions.|
-|`flowchart`|General workflows and process-like representations.|
+| Mermaid syntax    | Modeling purpose                                    |
+| ----------------- | --------------------------------------------------- |
+| `classDiagram`    | Class and structural relationships.                 |
+| `sequenceDiagram` | Participant interactions and message sequences.     |
+| `stateDiagram-v2` | States and transitions.                             |
+| `flowchart`       | General workflows and process-like representations. |
 
 Mermaid is useful for study notes because diagrams can be written as editable text and rendered directly in Obsidian.
 
