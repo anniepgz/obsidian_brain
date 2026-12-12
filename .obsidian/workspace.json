@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Software Engineer/Plan de Estudio/Study Guide.md",
+                "file": "Software Engineer/Plan de Estudio/Stage 3/Topic 23. Abstract Classes, Interfaces, Enumerations, and Association Classes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Study Guide"
+              "title": "Topic 23. Abstract Classes, Interfaces, Enumerations, and Association Classes"
             }
           },
           {
@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Software Engineer/Plan de Estudio/Stage 3/Topic 22 MULTIPLICITY,  NAVIGABILITY, ROLES, ANDN CONSTRAINS IN CLASS DIAGRAMS.md",
+                "file": "Software Engineer/Plan de Estudio/Stage 3/Topic 22. MULTIPLICITY,  NAVIGABILITY, ROLES, ANDN CONSTRAINS IN CLASS DIAGRAMS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Topic 22 MULTIPLICITY,  NAVIGABILITY, ROLES, ANDN CONSTRAINS IN CLASS DIAGRAMS"
+              "title": "Topic 22. MULTIPLICITY,  NAVIGABILITY, ROLES, ANDN CONSTRAINS IN CLASS DIAGRAMS"
             }
           }
         ],
@@ -234,7 +234,8 @@
   },
   "active": "7c4b26aa66fbff8d",
   "lastOpenFiles": [
-    "Software Engineer/Plan de Estudio/Stage 3/Topic 22 MULTIPLICITY,  NAVIGABILITY, ROLES, ANDN CONSTRAINS IN CLASS DIAGRAMS.md",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 22. MULTIPLICITY,  NAVIGABILITY, ROLES, ANDN CONSTRAINS IN CLASS DIAGRAMS.md",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 23. Abstract Classes, Interfaces, Enumerations, and Association Classes.md",
     "Software Engineer/Plan de Estudio/Study Guide.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 21. RELATIONSHIPS BETWEEN CLASSES.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML).md",
@@ -261,7 +262,6 @@
     "Software Engineer/Plan de Estudio/Stage 2",
     "Software Engineer/Plan de Estudio/Stage 1/Topic 6. SOFTWARE QUALITY.md",
     "Software Engineer/Plan de Estudio/Stage 1/Topic 4. SOFTWARE DEVELOPMENT LIFE CYCLE (SDLC).md",
-    "Software Engineer/Plan de Estudio/Stage 1/Topic 5. SOFTWARE DEVELOPMENT MODELS AND METHODOLOGIES.md",
     "topic2_relationships.png",
     "mermaid-diagram (2).png",
     "mermaid-diagram (1).png",
