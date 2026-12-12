@@ -433,12 +433,12 @@ This representation allows developers to understand the structural characteristi
 
 UML uses visibility markers to describe the accessibility of attributes and operations.
 
-|Symbol|Visibility|Meaning|
-|---|---|---|
-|`+`|Public|Accessible to other classifiers.|
-|`-`|Private|Accessible only within the defining classifier.|
-|`#`|Protected|Accessible within the defining classifier and its permitted specializations.|
-|`~`|Package|Accessible within the relevant package visibility scope.|
+| Symbol | Visibility | Meaning                                                                      |
+| ------ | ---------- | ---------------------------------------------------------------------------- |
+| `+`    | Public     | Accessible to other classifiers.                                             |
+| `-`    | Private    | Accessible only within the defining classifier.                              |
+| `#`    | Protected  | Accessible within the defining classifier and its permitted specializations. |
+| `~`    | Package    | Accessible within the relevant package visibility scope.                     |
 
 For example:
 
