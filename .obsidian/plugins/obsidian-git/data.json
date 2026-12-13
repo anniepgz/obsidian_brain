@@ -21,7 +21,7 @@
   "updateSubmodules": false,
   "syncMethod": "rebase",
   "rebaseAutoStash": "enabled",
-  "mergeStrategy": "none",
+  "mergeStrategy": "theirs",
   "customMessageOnAutoBackup": false,
   "autoBackupAfterFileChange": true,
   "treeStructure": false,
