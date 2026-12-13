@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Software Engineer/Plan de Estudio/Stage 3/Topic 18. CLASSIFICATION AND SELECTION OF UML DIAGRAMSTOPIC.md",
+                "file": "Software Engineer/Plan de Estudio/Study Guide.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Topic 18. CLASSIFICATION AND SELECTION OF UML DIAGRAMSTOPIC"
+              "title": "Study Guide"
             }
           },
           {
@@ -55,16 +55,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.md",
+                "file": "Software Engineer/Plan de Estudio/Stage 3/Topic 25..md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Especificación de Requisitos"
+              "title": "Topic 25."
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -232,17 +232,19 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "7c4b26aa66fbff8d",
+  "active": "09ef044b9a7c8fdc",
   "lastOpenFiles": [
-    "Software Engineer/Plan de Estudio/Stage 3/Topic 21. RELATIONSHIPS BETWEEN CLASSES.md",
+    "Software Engineer/Plan de Estudio/Study Guide.md",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 25..md",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 24. OBJECT DIAGRAMS. INSTANCES AND RELATIONSHIPS.md",
+    "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 20. CLASS DIAGRAMS.md",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 21. RELATIONSHIPS BETWEEN CLASSES.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 18. CLASSIFICATION AND SELECTION OF UML DIAGRAMS.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 19. USE CASE DIAGRAMS. Actors, Relationships, Generalization, Include, and Extend.md",
-    "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 22. MULTIPLICITY,  NAVIGABILITY, ROLES, ANDN CONSTRAINS IN CLASS DIAGRAMS.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML).md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 23. ABSTRACT CLASSES, INTERFACES, ENUMERATIONS, AND ASSOCIATION CLASSES.md",
-    "Software Engineer/Plan de Estudio/Study Guide.md",
     "Software Engineer/Plan de Estudio/Stage 3/Stage 3.md",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 15. DOMAIN ANALYSIS.md",
     "nota prueba.md",
@@ -260,8 +262,6 @@
     "Software Engineer/Plan de Estudio/Stage 2/Stage 2.md",
     "Software Engineer/Plan de Estudio/Stage 1/Topic 1. INTRODUCTION TO SOFTWARE ENGINEERING.md",
     "Software Engineer/Plan de Estudio/Stage 2",
-    "Software Engineer/Plan de Estudio/Stage 1/Topic 6. SOFTWARE QUALITY.md",
-    "Software Engineer/Plan de Estudio/Stage 1/Topic 4. SOFTWARE DEVELOPMENT LIFE CYCLE (SDLC).md",
     "topic2_relationships.png",
     "mermaid-diagram (2).png",
     "mermaid-diagram (1).png",
