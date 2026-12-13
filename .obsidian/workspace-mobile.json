@@ -11,10 +11,14 @@
             "id": "bda612e3e7b82fa2",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "diff-view",
+              "state": {
+                "aFile": ".obsidian/plugins/obsidian-icon-folder/main.js",
+                "bFile": ".obsidian/plugins/obsidian-icon-folder/main.js",
+                "aRef": ""
+              },
+              "icon": "git-pull-request",
+              "title": "Diff: main.js"
             }
           }
         ]
@@ -154,9 +158,19 @@
           "icon": "lucide-list",
           "title": "Outline"
         }
+      },
+      {
+        "id": "d8bd93a2f77cff82",
+        "type": "leaf",
+        "state": {
+          "type": "git-view",
+          "state": {},
+          "icon": "git-pull-request",
+          "title": "Source Control"
+        }
       }
     ],
-    "currentTab": 0
+    "currentTab": 3
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -175,6 +189,7 @@
   },
   "active": "bda612e3e7b82fa2",
   "lastOpenFiles": [
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 23. ABSTRACT CLASSES, INTERFACES, ENUMERATIONS, AND ASSOCIATION CLASSES.md",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 8 - 9. REQUIREMENTS ELICITATION AND CLASSIFICATION.md",
     "Software Engineer/Plan de Estudio/Plan de Estudio.md",
     "Software Engineer/Software Engineer.md",
