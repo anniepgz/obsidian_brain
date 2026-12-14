@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Software Engineer/Plan de Estudio/Stage 3/Topic 23. ABSTRACT CLASSES, INTERFACES, ENUMERATIONS, AND ASSOCIATION CLASSES.md",
+                "file": "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Topic 23. ABSTRACT CLASSES, INTERFACES, ENUMERATIONS, AND ASSOCIATION CLASSES"
+              "title": "Especificación de Requisitos"
             }
           }
         ],
@@ -243,6 +243,9 @@
   },
   "active": "c249fcaa5c47a3e8",
   "lastOpenFiles": [
+    "Especificación de Requisitos.pdf",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 23. ABSTRACT CLASSES, INTERFACES, ENUMERATIONS, AND ASSOCIATION CLASSES.md",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 22. MULTIPLICITY,  NAVIGABILITY, ROLES, ANDN CONSTRAINS IN CLASS DIAGRAMS.md",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 16. BUSINESS PROCESS MODELING (BPMN and Workflows).md",
     "Software Engineer/Plan de Estudio/Stage 3/Stage 3.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 31. CONSISTENCY AND TRACEABILITY ACROSS UML MODELS..md",
@@ -258,7 +261,6 @@
     "Software Engineer/Plan de Estudio/Stage 3/Topic 26. COMMUNICATION DIAGRAMS. COLLABORATION AND INTERACTION BETWEEN OBJECTS.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 27. ACTIVITY DIAGRAMS. ACTIONS, DECISIONS, FORKS, AND CONCURRENCY.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 28. STATE MACHINE DIAGRAMS. STATES, TRANSITIONS, EVENTS, AND CONDITIONS.md",
-    "Software Engineer/Plan de Estudio/Stage 3/Topic 23. ABSTRACT CLASSES, INTERFACES, ENUMERATIONS, AND ASSOCIATION CLASSES.md",
     "Software Engineer/Plan de Estudio/Stage 1/Topic 5. SOFTWARE DEVELOPMENT MODELS AND METHODOLOGIES.md",
     "Software Engineer/Plan de Estudio/Stage 1/Topic 4. SOFTWARE DEVELOPMENT LIFE CYCLE (SDLC).md",
     "Software Engineer/Plan de Estudio/Stage 1/Topic 3. NATURE OF SOFTWARE.md",
@@ -266,13 +268,11 @@
     "Software Engineer/Plan de Estudio/Stage 3/Topic 20. CLASS DIAGRAMS.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 21. RELATIONSHIPS BETWEEN CLASSES.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 18. CLASSIFICATION AND SELECTION OF UML DIAGRAMS.md",
-    "Software Engineer/Plan de Estudio/Stage 3/Topic 22. MULTIPLICITY,  NAVIGABILITY, ROLES, ANDN CONSTRAINS IN CLASS DIAGRAMS.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML).md",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 15. DOMAIN ANALYSIS.md",
     "nota prueba.md",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 13 - 14.  REQUIREMENTS VERIFICATION, VALIDATION, TRACEABILITY, AND CHANGE MANAGEMENT.md",
     "Software Engineer/Plan de Estudio/Stage 3",
-    "Software Engineer/Plan de Estudio/Stage 2/Topic 11. INTRODUCTION TO REQUIREMENTS ENGINEERING. Requirements documentation, specification, and management.md",
     "Software Engineer/Plan de Estudio/Stage 2",
     "topic2_relationships.png",
     "mermaid-diagram (2).png",
