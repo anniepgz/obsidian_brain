@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Software Engineer/Plan de Estudio/Stage 2/Topic 16. BUSINESS PROCESS MODELING (BPMN and Workflows).md",
+                "file": "Software Engineer/Plan de Estudio/Stage 3/Topic 23. ABSTRACT CLASSES, INTERFACES, ENUMERATIONS, AND ASSOCIATION CLASSES.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Topic 16. BUSINESS PROCESS MODELING (BPMN and Workflows)"
+              "title": "Topic 23. ABSTRACT CLASSES, INTERFACES, ENUMERATIONS, AND ASSOCIATION CLASSES"
             }
           }
         ],
@@ -224,7 +224,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 431.0999755859375
+    "width": 278.2999267578125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -243,8 +243,8 @@
   },
   "active": "c249fcaa5c47a3e8",
   "lastOpenFiles": [
-    "Software Engineer/Plan de Estudio/Stage 3/Stage 3.md",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 16. BUSINESS PROCESS MODELING (BPMN and Workflows).md",
+    "Software Engineer/Plan de Estudio/Stage 3/Stage 3.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 31. CONSISTENCY AND TRACEABILITY ACROSS UML MODELS..md",
     "node_modules",
     "_tmp_22792_22c1062138835e87c40bcbc4f54bdf75",

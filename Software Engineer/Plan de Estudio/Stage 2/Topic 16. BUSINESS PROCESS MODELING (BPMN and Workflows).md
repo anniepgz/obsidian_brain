@@ -16,7 +16,6 @@ Its main purposes are to:
 - Identify activities that can be automated through software.
 - Establish system boundaries and derive functional requirements.
 
-**Source:** Sommerville (2016), *Software Engineering*, Chapter 5, §5.1, pp. 143–144.
 
 ## 2. Workflows
 
