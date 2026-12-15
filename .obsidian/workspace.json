@@ -39,13 +39,11 @@
             "id": "c249fcaa5c47a3e8",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.md",
-                "mode": "source",
-                "source": false
+                "file": "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.pdf"
               },
-              "icon": "lucide-file",
+              "icon": "lucide-file-text",
               "title": "Especificación de Requisitos"
             }
           }
@@ -112,7 +110,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 323.8999938964844
+    "width": 382.3000183105469
   },
   "right": {
     "id": "be256bbebb8d7583",
@@ -241,21 +239,25 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "c249fcaa5c47a3e8",
+  "active": "c4ccc65ac5974414",
   "lastOpenFiles": [
-    "Especificación de Requisitos.pdf",
+    "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.md",
+    "Software Engineer/Plan de Estudio/Study Guide.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 23. ABSTRACT CLASSES, INTERFACES, ENUMERATIONS, AND ASSOCIATION CLASSES.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 22. MULTIPLICITY,  NAVIGABILITY, ROLES, ANDN CONSTRAINS IN CLASS DIAGRAMS.md",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 21. RELATIONSHIPS BETWEEN CLASSES.md",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 19. USE CASE DIAGRAMS. Actors, Relationships, Generalization, Include, and Extend.md",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 18. CLASSIFICATION AND SELECTION OF UML DIAGRAMS.md",
+    "Software Engineer/Plan de Estudio/Stage 3/Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML).md",
+    "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.pdf",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 16. BUSINESS PROCESS MODELING (BPMN and Workflows).md",
     "Software Engineer/Plan de Estudio/Stage 3/Stage 3.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 31. CONSISTENCY AND TRACEABILITY ACROSS UML MODELS..md",
     "node_modules",
     "_tmp_22792_22c1062138835e87c40bcbc4f54bdf75",
-    "Software Engineer/Plan de Estudio/Study Guide.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 30. DEPLOYMENT DIAGRAMS. NODES, ARTIFACTS, AND PHYSICAL DISTRIBUTION.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 29. COMPONENT DIAGRAMS. COMPONENTS, INTERFACES, AND DEPENDENCIES.md",
     "Software Engineer/Plan de Estudio/Stage 3/Untitled.base",
-    "Software Engineer/Plan de Estudio/Stage 3/Topic 19. USE CASE DIAGRAMS. Actors, Relationships, Generalization, Include, and Extend.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 24. OBJECT DIAGRAMS. INSTANCES AND RELATIONSHIPS.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 25. SEQUENCE DIAGRAMS. LIFELINES, MESSAGES, ACTIVATIONS, AND COMBINED FRAGMENTS.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 26. COMMUNICATION DIAGRAMS. COLLABORATION AND INTERACTION BETWEEN OBJECTS.md",
@@ -264,11 +266,7 @@
     "Software Engineer/Plan de Estudio/Stage 1/Topic 5. SOFTWARE DEVELOPMENT MODELS AND METHODOLOGIES.md",
     "Software Engineer/Plan de Estudio/Stage 1/Topic 4. SOFTWARE DEVELOPMENT LIFE CYCLE (SDLC).md",
     "Software Engineer/Plan de Estudio/Stage 1/Topic 3. NATURE OF SOFTWARE.md",
-    "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 20. CLASS DIAGRAMS.md",
-    "Software Engineer/Plan de Estudio/Stage 3/Topic 21. RELATIONSHIPS BETWEEN CLASSES.md",
-    "Software Engineer/Plan de Estudio/Stage 3/Topic 18. CLASSIFICATION AND SELECTION OF UML DIAGRAMS.md",
-    "Software Engineer/Plan de Estudio/Stage 3/Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML).md",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 15. DOMAIN ANALYSIS.md",
     "nota prueba.md",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 13 - 14.  REQUIREMENTS VERIFICATION, VALIDATION, TRACEABILITY, AND CHANGE MANAGEMENT.md",
