@@ -39,11 +39,13 @@
             "id": "c249fcaa5c47a3e8",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.pdf"
+                "file": "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
+              "icon": "lucide-file",
               "title": "Especificación de Requisitos"
             }
           }
@@ -239,8 +241,9 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "c4ccc65ac5974414",
+  "active": "c249fcaa5c47a3e8",
   "lastOpenFiles": [
+    "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.pdf",
     "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.md",
     "Software Engineer/Plan de Estudio/Study Guide.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 23. ABSTRACT CLASSES, INTERFACES, ENUMERATIONS, AND ASSOCIATION CLASSES.md",
@@ -249,7 +252,6 @@
     "Software Engineer/Plan de Estudio/Stage 3/Topic 19. USE CASE DIAGRAMS. Actors, Relationships, Generalization, Include, and Extend.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 18. CLASSIFICATION AND SELECTION OF UML DIAGRAMS.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 17. FUNDAMENTALS OF THE UNIFIED MODELING LANGUAGE (UML).md",
-    "Software Engineer/Proyecto Ernesto_Gym/Especificación de Requisitos.pdf",
     "Software Engineer/Plan de Estudio/Stage 2/Topic 16. BUSINESS PROCESS MODELING (BPMN and Workflows).md",
     "Software Engineer/Plan de Estudio/Stage 3/Stage 3.md",
     "Software Engineer/Plan de Estudio/Stage 3/Topic 31. CONSISTENCY AND TRACEABILITY ACROSS UML MODELS..md",
